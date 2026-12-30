@@ -12,6 +12,9 @@ A hook is the first 3 seconds or so. Keep one line per hook, add new ones the da
 | Store stampede | Women rush in, a pile of product, the hero grabs one, cut home |
 | Clerk handover | 4 s. Card taps, clerk pushes the box to the lens: "Here you go" |
 | Shocked at the display | 4.5 s. Hand to mouth, points, shouts, fast pan to the product |
+| She fainted | Sees the shelf, sinks, friend catches her then reaches over her for the box; one eye opens. Not rendered yet |
+| He carried her out | Arms full of boxes, partner walks off with her over his shoulder, she still has one. Not rendered yet |
+| High noon | Two shoppers duel for one box, then a full cart rolls past. Not rendered yet |
 
 ## Gift and unboxing
 | Hook | What happens |
