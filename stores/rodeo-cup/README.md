@@ -17,3 +17,7 @@ Layout reference: coachcups.shop product page. Our own brand, copy, photos and c
 - Add-ons are off. If confirmed: create them as products, pick them in the section, add an FAQ question.
 
 Left out from the reference: "20 left" (shows only from real stock of 20 or fewer), its reviews (review blocks are ready for real ones), its inflated compare-at prices, free shipping claim (not confirmed).
+
+## Whole-store setup (published Dec 30, 2026)
+Homepage (`index`), every collection including the catalog (`collection`) and the default `product` template all show this page. Rodeo logo, icon, colours and fonts (Zilla Slab, Assistant) are theme settings, so cart, contact, search and policy pages match. Placeholder social icons were removed from the footer.
+When a second product is added: put the normal `main-collection` section back in `templates/collection.json` and the normal `product-information` section in `templates/product.json` (both in Horizon 4.5.1).
