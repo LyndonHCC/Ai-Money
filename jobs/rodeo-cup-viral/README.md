@@ -22,7 +22,7 @@ Western baseline: ranch.wallet 721K (8.4 s), down.south.apparel 706K (15.6 s). N
 
 ## Shared rules
 - 9:16, 9 to 12 s, handheld phone, flat store light, ordinary faces. No speech in any of them, so no lip sync risk.
-- Store: big-box look from `library/environments/big-box-stores.md`. Target name, bullseye and uniform only once the user confirms permission for Target itself; otherwise plain red carts, no signs.
+- Store: big-box look from `library/environments/big-box-stores.md`. Target name, bullseye, red carts and red-top staff are allowed: the user confirmed the deal on Dec 30, 2026.
 - Our boxes fill ONE endcap, 4 across, 3 shelves. A taken box leaves a gap that stays.
 - Adults only, 24 to 38. New faces, nobody from a reference.
 - Text off by default (house rule). The line under each concept is the post caption, and the on-screen line if the user wants one.
@@ -88,7 +88,7 @@ Post: "This aisle ain't big enough for the both of us 🤠 Comment RODEO"
 | 0.0-1.8 | Low at boot height between two pairs of cowgirl boots, one box standing on the shelf end behind, centre frame |
 | 1.8-3.4 | Two quick close-ups: Josie's eyes narrow under the hat; Marlene's fingers wiggle beside her hip |
 | 3.4-5.0 | Wide. Both lunge, both hands land on the same box, neither lets go |
-| 5.0-7.4 | An employee in a plain red top walks through behind, pushing a cart stacked with the same boxes. Both heads turn together. They let go, straighten their hats |
+| 5.0-7.4 | A Target employee (red top, khakis, name badge) walks through behind, pushing a cart stacked with the same boxes. Both heads turn together. They let go, straighten their hats |
 | 7.4-10.0 | Each walks off hugging her own box; then end card shot |
 
 The full cart is the joke and keeps it honest: no false "last one" claim.

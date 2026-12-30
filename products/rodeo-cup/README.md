@@ -4,4 +4,4 @@ Masters are frames of the user's own cup video (Dec 30, 2026).
 - `box-lettering.jpg`: sharp close-up for the exact lettering (top edge cropped off).
 - `cup-master.jpg`: cowhide sleeve, clear smoke lid and straw with a fringed turquoise charm, tan stitched leather handle ON THE RIGHT, leather patch above a tooled floral band, silver concho with a turquoise stone, hang tag under the handle.
 - Never lose: concho centred on the band, straw charm, white stitching on the handle, exact spelling STANLEY / RODEO / LIMITED EDITION.
-- Open: the store page sells it as "Rodeo Cowhide Tumbler" and never says Stanley. The ads and the page must match before ads run.
+- The store page stays "Rodeo Cowhide Tumbler" with no Stanley name (user's decision, Dec 30, 2026).
