@@ -31,6 +31,7 @@ This file loads at the start of every session. It holds the working method for t
 | Sounds | `search_sound_effects`, `download_sound_effect`, `separate_stems` | |
 
 - Model names and prices change. Check `models_explore` if a name fails, and run the matching `estimate_*_cost` before the first use of any model. One untested model once cost 256 credits.
+- **Apify** (finding viral videos): the key is a network secret on the "Ai-Money" environment, sent automatically to `api.apify.com`. Never ask for it in chat or write it to a file. Before any run, read `GET /v2/users/me/limits`: the free plan's credit is small and shared by every session. Set `maxTotalChargeUsd` on each run, start with the cheap Instagram search (`tools/ig_ai_sellers.py`), and ask the user before one job uses more than $0.50. TikTok searches used the most credit so far.
 - If a filter refuses something, use honest wording, change the staging or try another suitable model. Never disguise a licensed character or a real person to get past a filter. Tell the user what was blocked.
 
 ## 2. Rights and honesty
