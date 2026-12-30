@@ -188,3 +188,4 @@ Ask the user for these in the first session and keep them current.
 
 ## 15. Lessons log
 Add one line per lesson: date, what went wrong, the cause, the fix.
+- Dec 30, 2026: a straw end in a store photo read as a solid metal rod. A straw needs a thin rim and a visible dark hole at the top, in see-through plastic. Check every straw at full size before a photo goes live.

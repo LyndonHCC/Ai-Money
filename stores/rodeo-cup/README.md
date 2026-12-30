@@ -21,3 +21,10 @@ Left out from the reference: "20 left" (shows only from real stock of 20 or fewe
 ## Whole-store setup (published Dec 30, 2026)
 Homepage (`index`), every collection including the catalog (`collection`) and the default `product` template all show this page. Rodeo logo, icon, colours and fonts (Zilla Slab, Assistant) are theme settings, so cart, contact, search and policy pages match. Placeholder social icons were removed from the footer.
 When a second product is added: put the normal `main-collection` section back in `templates/collection.json` and the normal `product-information` section in `templates/product.json` (both in Horizon 4.5.1).
+
+## Photo edits (Dec 30, 2026, user request, live)
+- Gallery photo 3: fringe purse taken off the straw, plain see-through brown straw with an open top. File name still says "topper".
+- Gallery photo 4: the solid rod in the bag opening is now a hollow straw.
+- Both are edits of the originals (`gpt_image_2_6`, 8 credits for 4 options), swapped in place with Shopify `fileUpdate`. Originals: commit 88ae4fa.
+- The purse is still in the unboxing video, the box art, the "Fringe bag topper" reason and the "what comes in the box" text.
+- From the cloud session the Higgsfield and Shopify image hosts are blocked. What works: `media_import_url` with the public store photo address, then the Higgsfield sandbox for sizing and for the upload to Shopify (staged upload, PUT, only the Content-Type header).
