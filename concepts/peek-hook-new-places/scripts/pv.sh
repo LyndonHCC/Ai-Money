@@ -1,0 +1,3 @@
+n=$1; a=$2; b=$3; D=$4; F=$5
+ffmpeg -v error -y -loop 1 -framerate 24 -t 0.9 -i $a -loop 1 -framerate 24 -t 2.5 -i $b -i body_$n.mp4 -i cap/c1.png -i cap/c2.png -i mx_$n.wav -filter_complex "[0]scale=1080:1920,setsar=1,trim=end_frame=20[x];[1]scale=1080:1920,setsar=1,trim=end_frame=58[y];[2]setsar=1[z];[x][y][z]concat=n=3:v=1,format=yuv420p[v];[v][3]overlay=enable='lt(n,$D)'[w];[w][4]overlay=enable='gte(n,$D)'[o]" -map "[o]" -map 5:a -r 24 -frames:v $F -c:v libx264 -profile:v high -pix_fmt yuv420p -crf 20 -preset veryfast -c:a aac -b:a 192k -movflags +faststart PREVIEW_$n.mp4
+ffprobe -v error -count_packets -show_entries stream=codec_type,nb_read_packets,duration -of csv=p=0 PREVIEW_$n.mp4

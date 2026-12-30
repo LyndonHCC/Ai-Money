@@ -14,6 +14,8 @@ description: Turn a reference video into a finished vertical ad with our own cha
 
 Ask in one short message for anything missing: product variant, what changes, who speaks and the exact words, sound, credit limit.
 
+Before planning, look in `concepts/README.md` and search `library/lessons/full-log.md` for the same format or product.
+
 ## 2. Study (section 4)
 Make `jobs/<video>/README.md` with:
 - take table (frames, camera, counts, product side, prop states)

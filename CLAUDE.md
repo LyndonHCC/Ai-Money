@@ -12,7 +12,9 @@ This file loads at the start of every session. It holds the working method for t
   - `library/reference-study/voice-study.md` before making any voice
   - `library/environments/<place>.md` before making or judging a still set in that place
   - `library/reference-study/README.md` for what makes reference ads work, with benchmark numbers
-  - `hooks/README.md` for opening ideas
+  - `hooks/README.md` for opening ideas, `hooks/hooks-already-made.md` for the ones already used
+  - `concepts/README.md` when the user names a concept or wants a new video idea, then that concept's folder
+  - `library/lessons/full-log.md`: SEARCH it (never read it whole) for any product, format, model or problem before starting. Where it disagrees with this file, this file wins
 
 ## 1. Accounts and models
 | Job | Model (Higgsfield connector) | Notes |
@@ -189,3 +191,4 @@ Ask the user for these in the first session and keep them current.
 ## 15. Lessons log
 Add one line per lesson: date, what went wrong, the cause, the fix.
 - Dec 30, 2026: a straw end in a store photo read as a solid metal rod. A straw needs a thin rim and a visible dark hole at the top, in see-through plastic. Check every straw at full size before a photo goes live.
+- Dec 30, 2026: the fuller starter kit was merged in (concepts, characters, jobs, full log). Its characters, voices, brand permissions and job IDs belong to the kit's original owner: use them as examples and cast our own. The preview video zips stay on the user's computer; ask for one video when needed.

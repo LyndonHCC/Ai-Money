@@ -1,0 +1,12 @@
+# "I know you're gonna scroll because I'm weird looking" porch concept
+Original: @kindredlamps reel, 15 s; our first boy version = deliverables/christian-lamps-video/ (v7). Cuts at 24 fps: 4.75 5.62 6.79 7.92 8.79 (first lamp) 10.54 11.54 12.62 13.96.
+## Timothy, younger, plain black tee (Dec 29): pictures + voices SENT, waiting for the yes and a voice pick
+Stills (edits of v7 frames 2/118/140/168/194 + anchor 8170b353): 1 porch a43993c7-bf55-4f83-bf80-962d4b470f48, 2 paint 8fbc00eb-6222-480f-b91c-b8652983af26, 3 saw ffc2630d-554c-405a-8eb0-ce883f40fa70, 4 pour 88ff6321-641c-42ef-9b40-74b556167e3f, 5 sander 948d5584-4d1d-4b80-a399-e9a79ebbdf32.
+Voices (clone e3b470e9): 1 = 5987e9a7-d9dc-4c70-928e-47994996eab2 (minimax, 4.6 s, 203 Hz, likeness 0.92, word times within 0.15 s of the original), 2 = b6a84988-ca51-40cb-8d0f-0da6f734ad14 (5.3 s, sadder), 3 = f5afc88c-b512-47df-adad-476babf5e962 (5.8 s).
+Plan: Genjutsu flash 720p driven by the v7 clips, separate lip pass on the porch, song Ordinary with the drop on the first lamp (Rescue at Sea, the one he pours), saw / pour / sander sounds, existing lamp clips reused, captions with the Comment "Lamp" ending.
+User picked VOICE 3 and asked for the captions of the original reel in our niche: “Nobody’s buying Christian lamps from a kid like you” 😂 (first frame to the end of the sanding), then Christian brothers and sisters, you buying one? 🥹🤎 (lamps). captions/mk.py.
+Timeline 30 fps, 447 frames: porch 0, paint 165, saw 191, pour 226, sand 259, DROP Rescue at Sea 285, cross 318, Bethlehem 350, Walk on Water 383, Garden Prayer 416.
+Renders: porch WAN 2.7 6 s fbc29711-90c8-4047-b373-d6ec518990cb (tear wipe like the original; 6b8d8fae drops his head too low), lips sync_so fb7aa4e4-acd7-4a91-ad9b-283c374899c5 on a 480 px face crop (220,130 of 716x1284) enlarged to 960. Paint WAN a35f6da4-7290-4faf-8a49-064813bdf4ee from frame 16 (Genjutsu 5d7f7c9b made him heavy: the driver boy is big). Saw 5ae1d624-4e78-461f-a563-73042008ba48, pour 4b5337b6-0ac5-43c7-a6c6-13d0afdcde14, sander a15843f2-ef8b-4709-9bcb-f9e51062b01d = Genjutsu flash 720p on the v7 clips, right first try.
+Rebuild: scripts/join.sh -> Topaz -> scripts/mix.py SONG -> scripts/asm.sh.
+
+## Timothy DELIVERED (Dec 29): timothy/final/Weird_looking_porch_Timothy_1080p.mp4 (14.9 s, -14.1 LUFS, drop on the first lamp at 9.5 s). Topaz 54438172-6629-4674-b900-e395fa83bf71. About 79 credits after the yes.

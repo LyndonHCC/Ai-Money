@@ -1,0 +1,73 @@
+REFERENCE VIDEO PROBE: Harry Potter Heated Umbrella (Barbie Girls Run adaptation)
+Source: /root/.claude/uploads/5a0f520f-9379-5ad4-9adf-f97f1459a51d/edaea8de-IMG_1839.mov
+
+TECHNICAL DETAILS:
+- Duration: 8.1 seconds
+- Frame rate: 30 fps (243 total frames)
+- Resolution: 1080x1920 (9:16 aspect ratio)
+- Video codec: H.264 (assumed from MOV container)
+- Audio: Present (MP4 audio track)
+
+CONTENT STRUCTURE:
+Hard cuts detected: 6 cuts + 1 background change
+  - Cut at 1.07s (diff 59.9): Scene recomposition
+  - Cut at 2.27s (diff 55.9): Scene recomposition
+  - Cut at 3.83s (diff 47.2): Scene recomposition
+  - Cut at 5.47s (diff 55.7): Scene recomposition
+  - Cut at 6.47s (diff 43.0): Scene recomposition
+  - Cut at 6.90s (diff 58.1): Scene recomposition
+  - Background changed vs opening frame from 0.37s onward (camera should be locked)
+
+SHOT BREAKDOWN (from 10 fps frame analysis):
+- 0.0-1.07s: Woman in pink standing on gray street with oversized pink umbrella, man in black beside her
+- 1.07-2.27s: Woman holding pink umbrella, repositioned, different background
+- 2.27-3.83s: Woman manipulating umbrella (reaching, spinning, etc.)
+- 3.83-5.47s: Transition to rainy street scene, woman with umbrella and cars visible
+- 5.47-6.47s: Rainy street scene, more movement with umbrella and man
+- 6.47-6.90s: Different framing or angle shift
+- 6.90-8.10s: Final sequence with updated background/composition
+
+MOTION DATA (from pose.py at 15 fps sampling):
+- Body detected in 80% of frames (98/122 samples at 15 fps)
+- Face detected in 0% of frames (occluded by umbrella or not visible)
+- Shoulder width approach: 31% → 12% (significant forward movement/approach)
+- Fastest 0.5s approach window at 2.80s mark (+21 shoulder width points)
+- Step count: 19 detected over 5.87s = 3.2 steps/s
+  (Interpretation: running/jogging range; walking is 1.8-2.2, jogging 2.6-3.4, running 3.4+)
+- Torso lean: varies -21° to +177° (indicates full-body dynamics, tilting, possibly falls or reaches)
+- Arm movement: continuous, left and right arms in various positions (arms often > 100° from neutral)
+
+ON-SCREEN TEXT / OVERLAYS:
+- "BARBIE: Girl's RUN" text visible in top-left area throughout multiple shots
+- Comment UI visible in some frames (comment count, hearts/engagement metrics)
+- Status bar visible at top of some frames
+
+SETTING DETAILS:
+Reference video shows:
+- Multiple urban locations (gray street, rainy NYC street)
+- Background people visible (man in black, other pedestrians)
+- Various background elements (buildings, cars, yellow cabs)
+- Dynamic weather (dry → rainy transition implied)
+- Reference vehicle: yellow taxi cabs (NYC setting)
+
+CHARACTER CONSISTENCY:
+- Reference character: Barbie actress in pink outfit
+- Must be replaced with our Harry Potter character still (woman, Harry Potter outfit, holding Harry Potter umbrella)
+
+PRODUCT IN REFERENCE:
+- Oversized pink bubble dome umbrella (Barbie product)
+- Changes appearance/size between shots
+- Must be replaced with Harry Potter heated umbrella (dark navy, gold details, golden interior glow)
+
+CRITICAL NOTE FOR RECREATION:
+Reference is multi-shot edit (6+ hard cuts) with:
+1. Different backgrounds per shot
+2. Product design that varies (bubble dome size/shape changes)
+3. Multiple people (reference character + supporting cast)
+4. Text overlays that must be removed
+5. Dynamic framing and scene changes
+
+Our recreation character still shows ONE setting (NYC street with Empire State Building) with ONE continuous background. Using reference with Genjutsu motion control will require:
+- Cleaned reference (character and text removed) OR face swap to our character
+- Decision on whether to preserve hard cuts or create continuous shot
+- Product replacement must maintain consistency across all frames

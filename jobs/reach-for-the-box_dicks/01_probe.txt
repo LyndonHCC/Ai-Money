@@ -1,0 +1,6 @@
+stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=4.033333
+stream|codec_type=audio|r_frame_rate=0/0|duration=4.030000
+
+121 frames @ 30.0 fps, median frame diff 5.50
+no hard cuts
+BACKGROUND CHANGED vs the opening frame from 0.33s (camera should be locked)

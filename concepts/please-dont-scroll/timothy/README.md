@@ -1,0 +1,15 @@
+# "Christians please stay to see my Jesus lamps" garage video with TIMOTHY (user, Dec 28): pictures + voice sent, waiting for the yes
+Same video as final/Garage_Marcus_1080p_v2.mp4: same shots, cuts (84 113 146 179 211 244 260 277 309 342 375 407 440, 473 frames), captions g1-g4, song, lamps. Only Marcus -> Timothy, always the plain black JESUS LOVES YOU tee (no hoodie, no necklace).
+Voice: Timothy clone e3b470e9, text2speech_v2 minimax, ab25bef4-5a44-441e-9468-78a3cad16242 (11.3 s, "lamps" ends 2.8 s = the end of the opening shot, likeness 0.94).
+Stills (nano_banana_2 edits of the Marcus shots' first frames): 1 opening 27c38343-9cf9-40bf-a2e5-e4a9948668cb, 2 hand sanding 76f0d13b-987c-49fa-b68b-ed608434dc5f, 3 saw 0cc8dbe9-6070-43b7-8c85-2b7e7ad093a0, 4 carving 091986ce-b1d2-4815-9db0-60ebd910c61a, 5 lathe bc83e272-6776-4436-81d4-6195486228c1, 6 painting 0405e153-bdc9-4cfa-a86d-739c322bd19e, 7 blue pour 861c22f5-e3ae-4f8c-8897-f9ffd37a4593, 8 tweezers 092d580e-26a2-4b37-858e-40f6035e5384, 9 laundry pour ae6ccd50-a271-40ab-97cf-f9149ab6ef56, 10 sander e905a19a-d429-40e9-856b-336a1f2b4203.
+Plan: Genjutsu flash 720p, driver = the Marcus takes themselves (held to 3 s), opening count 2 + sync_so lips on a face crop, Topaz, assemble.sh/mix.py. Up to 120 credits.
+
+## YOUNGER TIMOTHY (user, Dec 28: "make him look 12-13, still with vitiligo") = the version to render
+Anchor 8170b353-c2f8-4e61-8a58-093d956f0dea (characters/vitiligo-lamp-guy/anchor_young_12-13.png). The older pictures above are in stills_older/ and are not used.
+Stills: 1 1f9117eb-dd57-43e4-ac84-43c53ec84535, 2 837de7b8-f876-4d71-9865-c39be2308059, 3 815d126a-71de-475f-9509-0c4af50cee1b (safety glasses), 4 1b5f1cc6-8f61-4794-9e59-2a36d3fb6d86 (step stool), 5 78aa675e-5a61-4116-90dc-eedea7722808, 6 c3eda3f1-1a53-4469-b50f-60110301551f, 7 56ac4156-d4c0-47f7-8d78-ba04989da427, 8 e823be70-f5b9-434d-828e-fb6c2fb4df9d, 9 6d4b0319-3919-4f46-ae8c-d15acbb80d7c, 10 2d357bd6-8341-47b3-8048-8731ca15d8a4.
+Watch in renders: the Marcus driver clips can pull him back to a bigger, older body; name "12 year old boy, thin arms, no moustache" in every prompt.
+
+## DELIVERED (Dec 28): ../final/Garage_Timothy_1080p.mp4 (473 frames, 15.77 s, -14.0 LUFS, cuts identical to Marcus v2, bass hit on the first lamp)
+Method: motion = our own finished MARCUS clips as Genjutsu flash drivers (held to 96 frames), one young-Timothy still each. All but one right first try; every move matched frame for frame.
+Renders: 1 1b403989-3561-4587-82f5-0f84ad6b6b25 (2e487811 spare), 2 7b4342d2, 3 e5bcf9c3, 4 06ff8f0b (redo), 5 0964df63, 6 9383e237, 7 9086b898, 8 331e2b3f, 9 c8258061, 10 af26b241. Lips: sync_so 4dc63e63 on a 320 px face crop (286,453 of 720x1280) enlarged to 960, put back whole. All shots joined at 720p (make_pre.sh), ONE Topaz bf558dcc, then assemble_timothy.sh.
+Lesson: the step stool added in still 4 (1b5f1cc6) broke apart in the render (floating boot). Do not add a prop the driver does not have; make the child shorter instead (still a46e3b30-abc2-49e1-9a94-9570ccdaa13d).

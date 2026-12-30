@@ -1,0 +1,4 @@
+# asm.sh MAKING1080(198f: 28/26/39/40/25/16/24) OUT.mp4
+K=/home/user/Ai-Dropship-/concepts/two-percent-vs-church;c=$K/captions
+u="setpts=N/30/TB,scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p"
+ffmpeg -v error -y -i $1 -i $K/lamps_1080_181f.mp4 -framerate 30 -loop 1 -i $c/c1.png -framerate 30 -loop 1 -i $c/c2.png -framerate 30 -loop 1 -i $c/c3.png -i $K/audio/mix.wav -filter_complex "[0]trim=end_frame=198,$u,unsharp=5:5:0.2[a];[1]$u[b];[a][b]concat=n=2:v=1,setpts=N/30/TB[v];[v][2]overlay=enable='lt(n,198)':shortest=1[w];[w][3]overlay=enable='between(n,198,297)':shortest=1[x];[x][4]overlay=enable='gte(n,298)':shortest=1,format=yuv420p[o]" -map "[o]" -map 5:a -frames:v 379 -r 30 -c:v libx264 -profile:v high -preset fast -crf 17 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -movflags +faststart $2

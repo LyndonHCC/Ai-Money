@@ -14,12 +14,15 @@ In Claude: Settings, then Connectors.
 - **AutoDS** (optional): suppliers and product research.
 - **Apify** (optional): finding popular videos. Save its token as a secret in the environment settings, never in a file.
 
+## Preview videos
+Three more zips hold small copies of 169 finished videos: `previews-1-concepts.zip`, `previews-2-products.zip` and `previews-3-products.zip`. Keep them on your computer to watch. To let Claude see one, attach that single video and say what you want changed. They do not need to go in the repository.
+
 ## The prompt
 ```
 Set up this repository as my video ad studio.
 
 1. If I attached video-starter-kit.zip, unzip it in a temporary folder and look through it. Then copy its contents into the top folder of this repository, including the hidden .claude folder. If a file already exists here, merge the two and keep my content. Remove nothing of mine.
-2. Read CLAUDE.md, START_HERE.md, the agents in .claude/agents, the skills in .claude/skills, and hooks/README.md. CLAUDE.md is your working memory from now on.
+2. Read CLAUDE.md, START_HERE.md, the agents in .claude/agents, the skills in .claude/skills, hooks/README.md and concepts/README.md. Search library/lessons/full-log.md when you need it, do not read it all at once. CLAUDE.md is your working memory from now on.
 3. Run the first-run setup in START_HERE.md and tell me in plain words what works and what is missing.
 4. Commit and push, so every new session starts with this knowledge.
 5. Then ask me, in one short message, for what section 14 of CLAUDE.md needs: my product, my buyers, my characters, which brands or songs I have permission to use, and my credit budget per video. Save my answers there.
@@ -54,6 +57,11 @@ After setup, a normal request looks like this: *"Remake this video with my produ
 | `library/environments/` | How real places look and work, so scenes do not look fake |
 | `library/reference-study/` | What makes reference ads work, plus the lip-sync and voice studies |
 | `hooks/` | Opening ideas |
-| `products/`, `characters/`, `concepts/`, `jobs/` | Empty, for your own work |
+| `concepts/` | Every video concept so far, with beats, lines and method. Start with its README |
+| `characters/` | The original characters and how to keep them the same |
+| `library/lessons/full-log.md` | The full diary: every video, what failed, what was approved |
+| `library/older-reference-notes/`, `library/niche-research/` | Earlier video notes and research on cup warmers |
+| `jobs/` | Worked examples: beat sheets, movement tables, full prompts |
+| `products/` | Empty, for your own product pictures |
 
 The studies mention videos and job numbers from the original projects. They are there as evidence for the rules; the job numbers will not open in another account.

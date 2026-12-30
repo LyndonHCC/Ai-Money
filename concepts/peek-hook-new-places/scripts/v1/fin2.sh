@@ -1,0 +1,4 @@
+cd /tmp/claude-0/s/837646516652/scratchpad/zi; n=$1; D=$2; T=$3
+ffmpeg -v error -y -i mx_$n.wav -af "aresample=192000,alimiter=limit=0.85:level=0:attack=2:release=60,aresample=44100" -c:a aac -b:a 256k $n.m4a
+ffmpeg -v error -y -i hk_$n.mp4 -i body_$n.mp4 -i cap/c1.png -i cap/c2.png -i $n.m4a -filter_complex "[0]unsharp=5:5:0.3,format=yuv420p,setsar=1[h];[1]setsar=1,format=yuv420p[b];[h][b]concat=n=2:v=1[v];[v][2]overlay=enable='lt(n,$D)'[w];[w][3]overlay=enable='gte(n,$D)'[o]" -map "[o]" -map 4:a -r 24 -frames:v $T -c:v libx264 -profile:v high -pix_fmt yuv420p -crf 17 -preset fast -c:a copy -movflags +faststart fin_$n.mp4
+echo $n $(ffprobe -v error -count_packets -show_entries stream=codec_type,nb_read_packets,duration -of csv=p=0 fin_$n.mp4) $(ffmpeg -i fin_$n.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2)

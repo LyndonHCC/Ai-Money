@@ -1,0 +1,4 @@
+# run in the work folder: nsz.mp4 (Topaz of booth 24-150, pack 0-78, paint 0-27, pour 0-31, sand 0-31), q1 saw, q2-q4 lamps
+N=/home/user/Ai-Dropship-/concepts/nobody-stopped
+f="format=yuv420p,setsar=1,setpts=PTS-STARTPTS"
+ffmpeg -v error -y -i nsz.mp4 -i q1.mp4 -i q2.mp4 -i q3.mp4 -i q4.mp4 -loop 1 -i $N/captions/c1.png -loop 1 -i $N/captions/c2.png -i $N/audio/ordinary_reference_full.mp3 -filter_complex "[0]split[x][y];[x]trim=end_frame=204,$f[a];[y]trim=start_frame=204:end_frame=293,$f[c];[1]$f[b];[2]$f[d];[3]$f[e];[4]$f[g];[a][b][c][d][e][g]concat=n=6:v=1,fps=30,unsharp=5:5:0.3[v];[v][5]overlay=enable='lt(t,10.785)':shortest=1[w];[w][6]overlay=enable='gte(t,10.785)':shortest=1,format=yuv420p[o];[7]atrim=0:13.7,afade=t=out:st=13.55:d=0.15[s]" -map "[o]" -map "[s]" -frames:v 411 -r 30 -c:v libx264 -profile:v high -preset veryfast -crf 16 -c:a aac -b:a 192k -movflags +faststart $N/final/Nobody_stopped_Michelle_1080p.mp4

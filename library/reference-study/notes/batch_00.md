@@ -1,0 +1,532 @@
+# Batch 00 notes: reference reels
+
+Triage: all 18 items are competitor or viral REFERENCES. None is one of our own renders. Many of the references are themselves AI-made: they carry an "AI content" tag, look too clean and have impossible physics. Two of the files are processed copies:
+- `cleaned_c40a9e0f` is a FLUX-cleaned copy of a reference. It has smeary blur patches where the captions were.
+- `raw_74414770` is a cropped/trimmed take of the CourtGlow reel (704x1248, 24 fps, no audio). It still shows the caption and UI.
+
+In the metrics, `speech_floor_gap_db` is the p95-p10 spread of the 100 ms loudness. Below about 9 dB with about 0 % quiet share means a continuous song bed.
+
+---
+### cleaned_c40a9e0f — Target x Starbucks "CupHug" box rush (cleaned)
+- **Concept:** store drop / "run to the display" rush. Product: Starbucks-collab cup warmer in a gift box. Buyer: women in their 20s-40s who love Starbucks and Target.
+- **Hook (0-0.5 s):** a woman sprints toward the camera already holding a box. Behind her, three women grab boxes from a balloon-decorated pallet under the Target bullseye. Motion builds right away (1.3 → 3.8 px at 1.5 s). The product stack is visible from frame 0.
+- **Beats:**
+  - 0-1.0 s: running and grabbing.
+  - 1.0-2.0 s: the camera pushes into the pallet.
+  - 2.0-3.0 s: POV hand pulls a box.
+  - 3.0-3.3 s: box held to the lens (Starbucks × CupHug, "but first coffee").
+  - Cut at 3.3 s.
+- **Pacing:** one 3.3 s handheld push-in. Motion peaks at 1.5-2.0 s.
+- **Camera / look:** handheld phone, eye height, pushing forward (shake 1.18). Bright store light, saturation 77. Sharpness is low (100) only because this is a cleaned copy.
+- **People / emotion:** 5 women with big open laughs (frenzy energy), but body moves stay natural.
+- **Sound:** constant song (gap 16.8 dB, onsets 7.2/s, no speech). LUFS -16.8.
+- **Text:** removed in this copy.
+- **Why it works:**
+  - FOMO stampede: other shoppers fighting over the product is social proof.
+  - The collab branding is readable on the box in the last frame.
+  - Balloons in brand colours make it feel like a real store "drop".
+- **Prompt takeaways:**
+  - Running path toward the lens at about 3-4 m/s, plus a forward camera push of about 30 % over 2 s.
+  - The end still must have the box flat to the lens with readable branding.
+  - Risky beats: several women grabbing boxes at once (hand/box merges, and box art gets garbled). Give a start still and an end still of the box close-up.
+
+### raw_09ddbd80 — Monster "The Idea vs The Result" dry-ice cup
+- **Concept:** idea vs result (DIY fail → product). Product: hot/cold car cup warmer in Monster Energy branding. Buyer: young men, car and energy-drink culture.
+- **Hook (0-0.56 s):** tattooed hands rip open a zip bag that pours out fog (dry ice) on his lap. Caption "The Idea 🫤". The visual is strange and smoky, and there is a cut at 0.56 s.
+- **Product reveal:** 3.83 s, a Monster-branded drawstring bag. The device itself is out at about 4.9 s.
+- **Beats:**
+  - 0-0.56 s: bag opens.
+  - 0.56-1.7 s: fog cup pulled out.
+  - 1.7-2.33 s: cup into the holder.
+  - 2.33-3.83 s: can into the fog cup, smoke spills.
+  - 3.83-5.88 s: caption "The Result 🤩😱". Drawstring bag opens and the warmer is pulled out.
+  - 5.88-6.26 s: warmer set in the console.
+  - 6.26-6.71 s: can slid in.
+- **Pacing:** 7 shots, mean shot 0.96 s (fastest in the batch). Cuts land on each hand action.
+- **Camera / look:** handheld POV in a car. Hard sunlight, crisp image (sharpness 523), luxury interior (Mercedes, BMW).
+- **People:** hands only. Tattoos and rings give the character a persona.
+- **Sound:** song only (gap 4.7 dB, onsets 7/s), loud at -14.6 LUFS, true peak -0.4.
+- **Text:** "The Idea 🫤" → "The Result 🤩😱". The handle sits on the right.
+- **Why it works:**
+  - The DIY hack is visually spectacular (fog), so the "idea" half is watchable by itself.
+  - The brand colour (Monster green) runs through bag, cup and can, so it reads as an official collab.
+  - Very short shots match the song and suit car-ASMR viewers.
+- **Prompt takeaways:**
+  - About 1 s per shot. Every shot is one hand action: grip → pull → place.
+  - Write "thick white dry-ice fog pours over the edge and sinks" for the fog.
+  - Risks:
+    - The reference brand leaks onto our can or warmer (the logo shows in the first frames).
+    - The drawstring opening.
+    - The can seating into the warmer (it needs an end still with the can seated).
+
+### raw_0a5bfc06 — Nike "DOOMSDAY shoes" 3-2-1 pyramid reveal
+- **Concept:** 3-2-1 blanket reveal of a stack in a store, with a crowd. Product: shoes in a pop-culture collab (Marvel cosplay crowd). Buyer: young male sneaker and Marvel fans.
+- **Hook (0-1.0 s):** a wide shot with a phone-filming crowd in the foreground and two staff holding a velvet drape over a tall pyramid with a metal emblem. Caption "NIKE just dropped DOOMSDAY shoes ⚡😱". The scale and the crowd stop the scroll.
+- **Reveal:** about 3.6-4.0 s. The drape flies up and back; the pyramid of green boxes shows; both staff throw their arms up.
+- **Beats:**
+  - 0-3.5 s: countdown. Staff lean and shout (the reference had voice; here it reads as music plus voice).
+  - 3.5-4.0 s: fling.
+  - 4.0-5.27 s: cheer, a Thor hammer is waved in the crowd.
+- **Pacing:** one locked take, 5.27 s.
+  - Motion is near 0.1 px until the fling, then jumps to 0.72 at 4.0-4.5 s.
+  - Camera shake 0.04, so it is effectively on a tripod or held very steady above the crowd.
+- **Look:** dark store, green uplights, heavy saturation (91), very sharp (1125).
+  - What makes it read real: dozens of hands holding up phones, which is the strongest "event" realism cue.
+- **People:** two staff with big comedic open-mouth shouting faces, plus a crowd in costume.
+- **Sound:** continuous (gap 8 dB): voices counting with the crowd, music/hype. -12.8 LUFS (loudest in the batch).
+- **Why it works:**
+  - Suspense from a covered object with a fixed reveal time.
+  - The crowd's phones give the event social proof.
+  - Cosplay ties into the collab and the reveal is a big payoff.
+- **Prompt takeaways:**
+  - Hold the drape still until 3.5 s (write a hold beat).
+  - The drape goes up and back over the top in 0.4 s and lands behind the stack.
+  - "Foreground crowd of 8+ raised phones filming" in the still.
+  - Risks:
+    - The fling fires early.
+    - The crowd's phones or hands melt.
+    - Garbled box art in the pyramid.
+  - The stack must be in the end still.
+
+### raw_0c567c5d — SavagePaws muscle-arms dog flipping off a truck
+- **Concept:** pet prank costume, a public reaction gag. Product: plush muscle-arm harness with middle fingers. Buyer: dog owners with an edgy sense of humour, aged 25-45.
+- **Hook (0-1.0 s):** a small black dog on the car seat turns and stands at the window with pink muscle arms flipping the bird at a man in a pickup. Caption "The best thing I've spent my adult money on.. 😭". The product shows in frame 0 (the arm is visible).
+- **Beats:**
+  - 0-1.0 s: dog turns and stands.
+  - 1.0-3.5 s: man stares, stone-faced.
+  - 3.5-4.5 s: slow grin.
+  - 4.5-5.5 s: woman in the passenger seat appears, laughing; he points.
+  - 5.5-6.6 s: head-back laugh.
+- **Pacing:** one take, 6.62 s. Motion is high only at the start (0.85 px in the first second), then nearly still. The payoff is the man's reaction building.
+- **Look:** grey daylight, flat colour (saturation 49), handheld from the back seat with low shake.
+- **Emotion:** the man's reaction goes deadpan → grin → laughing. Small to big over 3 s.
+- **Sound:** a song ("Who let the dogs out") from 0 s. The breathy laugh at about 5.5-6.6 s sits inside the vocal stem. Gap 18 dB, -14.5 LUFS. The song's well-known hook line is the audio gag.
+- **Why it works:**
+  - The dog is innocent, the gesture is rude, and a stranger reacts in real time.
+  - The real-time reaction arc gives a delayed payoff, which keeps people watching to the end.
+  - The song pun matches the subject.
+- **Prompt takeaways:**
+  - Write the stranger's expression timeline with seconds: stare 1-3 s, sly grin 3.2-4.4, doubles over 4.6-5.5, head back 5.6+.
+  - Keep the dog's back to the camera and the arms symmetric.
+  - Risks:
+    - Arm/finger shape.
+    - Small text on the stranger's cap.
+    - The passenger popping in too early.
+
+### raw_0f944c72 — Sideline Sips "vs… / The product…" Starbucks cup warmer (part B)
+- **Concept:** the second half of an idea-vs-product reel. Product: hot/cold car-and-chair cup warmer with a display. Buyer: sports moms on the sideline.
+- **Hook (0-0.2 s):** a jump-cut flash of the warmer with a lit red "58C". Caption "vs…". Then the hand lifts a Starbucks cup out.
+- **Beats:**
+  - 0-3.17 s: cup lifted and lid off, steaming coffee ("The product… ⚾").
+  - 3.17-5.37 s: can pushed into the warmer, then a finger press turns the display red 58C → blue 5C.
+  - 5.37-7.27 s: frosty can lifted to the lens.
+- **Pacing:** 4 shots, mean 1.82 s. Motion is front-loaded (1.28 px) and quiet during the can close-up.
+- **Look:** outdoor daylight, grass, a blue camp chair. POV over the knees. Saturated (102), handheld with low shake.
+- **People:** one older woman's hands, no face.
+- **Sound:** song bed (gap 5.3 dB), -15 LUFS, TP +0.5 (clipping). There is no speech in it; the button beep was buried.
+- **Text:** "vs…", then "The product… ⚾". Handle on the left.
+- **Why it works:**
+  - It demonstrates both functions (hot coffee, then a cold can) in 7 s.
+  - The display colour change is a clear visual proof.
+  - Everyday branded drinks (Starbucks, Bloom Pop) make it relatable.
+- **Prompt takeaways:**
+  - Show the press frame: "fingertip covers the display window at X s, the reading flips red→blue".
+  - Write "condensation beads" on the cold can.
+  - Risks:
+    - The display digits get garbled.
+    - The finger lands off the display.
+    - The lid comes back on.
+
+### raw_1e4d0ed0 — TARGET x Dr Pepper "Pepper Frost" cup (TikTok, AI content)
+- **Concept:** store checkout handover → car showcase. Product: Dr Pepper-collab heated/cooled car cup (red with snowflakes). Buyer: "Dr Pepper girlies", young women.
+- **Hook (0-1.5 s):**
+  - The clerk smiles at the counter with the box.
+  - A card taps the terminal and it turns green with a check (about 0.5-1.0 s).
+  - Caption "TARGET x Dr Pepper girlies 🎯🥤".
+  - The product box is in frame 0.
+- **Beats:**
+  - 0-4.43 s: clerk lifts the box and hands it to the customer (she says "Merry Christmas" in the reference audio; this copy has no audio).
+  - 4.43-5.4 s: box flap opens.
+  - 5.4-6.73 s: cup lifted from the box (blue 41°F).
+  - 6.73-8.3 s: can pushed in.
+  - 8.3-10.33 s: press, frosted can out.
+  - 10.33-11.87 s: lid off.
+  - 11.87-14.6 s: latte art with the Dr Pepper logo and steam, CTA caption 'Comment "SODA" if you want one! 🥤'.
+- **Pacing:** 7 shots, mean 2.1 s. The first shot is long (4.4 s, slow build); motion peaks at about 7 s and 12.5 s.
+- **Look:** very sharp (1254), warm indoor light, burgundy brand palette everywhere (apron, cans, car seat).
+- **People:** a smiling clerk with small, warm expressions, and POV hands with burgundy nails.
+- **Sound:** not in this file (no audio track). The ref plan says: her line plus a song.
+- **Text:** the persistent title, then a CTA in the last 2.5 s (keyword comment).
+- **Why it works:**
+  - The brand collab fantasy runs through everything (Target + Dr Pepper).
+  - A complete purchase → unbox → use story in 15 s.
+  - The latte-art logo is a "wow" end frame.
+  - The keyword CTA drives comments, which helps the algorithm.
+- **Prompt takeaways:**
+  - Card tap: write "card taps the terminal at 0.5 s, screen turns green with a check".
+  - Display changes red 136°F → blue 41°F.
+  - "Frosted can with mist."
+  - Latte art "about 2 cm below the rim".
+  - Risks:
+    - FLUX clean erasing the card or terminal.
+    - Round vs rectangular display shape drifting between stills.
+    - The lid state.
+
+### raw_32c6cc68 — Nike x US ARMY 3-2-1 pallet reveal
+- **Concept:** 3-2-1 blanket reveal (two people, tall pallet stack). Product: Nike collab shoes. Buyer: military and patriotic fans.
+- **Hook:**
+  - Two people in camo peek from both sides of an olive drape with big grins.
+  - The caption "NIKE x ARMY ⭐🪖" sits over a Nike-swoosh wall.
+  - "Three" is spoken at 0.0 s.
+- **Speech (whisper):** "Three, two, one! Let's see how this goes out!" over 0-4.0 s.
+- **Reveal:** 4.0-4.3 s. The drape is flung up and to the left, a 2x12 stack of boxes shows, and both cheer with arms up.
+- **Pacing:** one 4.97 s locked take (shake 0.05). Motion is 0.2-0.3 px until a 1.3 px spike at 4.0 s.
+- **Look:** bright store, deep focus, sharp (645).
+- **Emotion:**
+  - Big, playful faces: mouth O on each number, eyebrows up.
+  - Then a laughing scream on the reveal.
+  - Natural people, not models.
+- **Sound:** their own voices under a quiet music bed. Gap 7.5 dB, -13.2 LUFS, LRA 0.8 (very compressed).
+- **Why it works:**
+  - The countdown builds tension viewers can predict, so they stay for "one".
+  - Two people's chemistry carries it.
+  - The reveal shows a huge quantity at once, which reads as a big drop.
+- **Prompt takeaways:**
+  - Word times: three about 0.25, two 1.15, one 2.0, line 2.7-3.8, fling 4.0 s.
+  - Keep the drape still before 3.9 s.
+  - "Both faces visible beside the drape, never hidden."
+  - Use the reference's own voices or WAN native.
+  - Risks:
+    - Early fling.
+    - Lips held open in pauses.
+    - The stack's box count and text.
+
+### raw_48ff5691 — VolleyBeam "VOLLEYBALL practice in 1965 vs 2026"
+- **Concept:** "then vs now" comedy hook → projector showcase. Product: volleyball hologram projector. Buyer: families with sporty kids, Christmas gift.
+- **Hook (0-1.5 s):** a boy spikes a volleyball at the Christmas dinner table and it crashes into the china hutch. Grandpa ducks. Caption "VOLLEYBALL practice in 1965 😩😱". This is chaos in a festive setting.
+- **Beats:**
+  - 0-2.9 s: hook. The hutch falls; dad: "Hey! No!".
+  - 2.9-5.5 s: "Vs…": unbox, shrink-wrap peel, lid open, device out (with jump cuts).
+  - 5.5-8.0 s: plug-in, lens lights at about 7 s.
+  - 8.0-10.0 s: caption "…in 2026 🏐😎". Girl plays with a life-size arena on the walls.
+  - 10.0-12.7 s: dad and son.
+  - 12.7-15.7 s: man on a projected beach court.
+- **Pacing:** 7 shots, mean 2.24 s. Motion peaks in the hook (1.47) and at the plug-in (1.7), and is calm in the showcase (projected motion is not counted).
+- **Look:** a screen recording (1560 tall with the IG UI). Interior warm light in the hook, a dim room for the projection, the wall effect fills the frame.
+- **People:** a 3-generation family in the hook with big comic reactions. Showcase players are casual and absorbed in play.
+- **Sound:** a Christmas song (Mariah Carey) throughout. "Oh!" at about 1.0 s and "Hey! No!" at about 1.8 s. Silent dip at 6.5-7 s, then louder (-16 vs -23 dB). LRA 9.2.
+- **Text:** "…in 1965" → "Vs…" → "…in 2026". CTA "Link in bio - 50% OFF NOW!" in the description.
+- **Why it works:**
+  - A destruction gag in the first second.
+  - A nostalgic "then vs now" frame lets the viewer project their own kid.
+  - The projection fills the whole room, so the effect looks big.
+  - A festive song sets up gift intent.
+- **Prompt takeaways:**
+  - Hook object path: spike, ball into the glass at about 0.8 s, hutch tips 1.3-2.0 s.
+  - "Projection only on walls and ceiling, floor stays carpet."
+  - "Player stands on the carpet in front of the projection; shadow on the wall."
+  - Risks:
+    - The background morphing between start and end stills.
+    - A real ball appearing in the hands.
+    - The hutch fall timing.
+
+### raw_74414770 — CourtGlow 2v2 kids take (cropped clip)
+- **What it is:** a cut from the CourtGlow basketball projector reel. 2.5 s, no audio, caption 'Comment "BASKET" if you want this 😍'.
+- **Concept:** projected court on a living-room floor; 4 boys play 2v2 on the glowing lines.
+- **Hook:** action in frame 0 (a crossover dribble). The projector cone is visible at the bottom and the product is the light source.
+- **Pacing:** one 2.5 s take. Motion falls 0.46 → 0.11 as the play moves away toward the hoop.
+- **Look:** bright modern glass house, oak floor, sharp (852), AI-clean.
+- **People:** 4 boys of about 10, absorbed in play, no faces to camera.
+- **Why it works:**
+  - The product effect is shown in use with the whole friend group.
+  - The cone of light keeps the product in frame.
+  - CTA keyword.
+- **Prompt takeaways:**
+  - Projected court lines "light on the floor, not paint".
+  - Keep the projector fixed bottom-centre with its light cone.
+  - Kids drive left to right toward the hoop.
+  - Risks: kids' limbs in contact, ball merging, jersey changes.
+
+### raw_74434257 — HOLOFOOTY "GoodBye PS5"
+- **Concept:** prank/rage hook → "this is better" gift. Product: soccer hologram goal projector. Buyer: gamer guys and their girlfriends/moms.
+- **Hook (0-1.7 s):** a guy plays FIFA on a giant TV in a decorated soccer man-cave. His girlfriend walks to the PS5 with a cola bottle and starts pouring. Caption "GoodBye PS5 😱".
+- **Beats:**
+  - 1.7-3.2 s: cola pours, he jumps up: "What are you doing?" (whisper 1.68-5.09).
+  - 3.2-4.73 s: she hands him a gift bag, smiling.
+  - 4.73-5.53 s: top-down box ("This SOCCER projector is much better.. 🤩⚽").
+  - 5.53-6.67 s: box open, glowing ball.
+- **Pacing:** 4 shots, mean 1.67 s. Motion spikes at 3.0 s (him jumping up, 1.64) and 5.5 s (box open, 2.1).
+- **Look:** warm LED ceiling light, sharp (926), a lived-in room with lots of props (jerseys, scarves, balls, tree).
+- **Emotion:** she is calm with a sly smile; he panics (big body move, small face because his back is to the camera).
+- **Sound:** a line of dialogue over a song. Gap 17 dB, -15.6 LUFS, onsets only 1.35/s (sparse).
+- **Why it works:**
+  - Destroying a PS5 is outrage bait that shocks gamers.
+  - The gift twist resolves it.
+  - The product is framed as better than a console.
+  - The room is full of identity cues for the niche.
+- **Prompt takeaways:**
+  - Pour from the open bottle (no cap) onto the console at 1.0-3.0 s.
+  - He jumps up at 2.5 s.
+  - One spoken line about 2.0-3.0 s.
+  - Risks:
+    - The cap returning.
+    - The liquid stream.
+    - TV screen content.
+    - Garbled box text.
+
+### raw_8afd085e — HOLOFOOTY unbox + "Kick on" (product moment)
+- **Concept:** the product demo tail of the HOLOFOOTY reel: unbox → foot press → voice "Kick-off".
+- **Beats:**
+  - 0-0.43 s: hands on the box.
+  - 0.43-2.17 s: box open, hand touches the glowing ball.
+  - 2.17-3.37 s: a foot presses the ball on the garage floor, the green base ring lights, and the device voice says "Kick on/off".
+- **Pacing:** 3 shots. Motion dies after the open (0.7 → 0.01). The payoff is light and voice, not movement.
+- **Look:** dark slate/concrete, green neon accents, product-photo style.
+- **Sound:** song plus the device announcer at about 2.5-3.3 s. LUFS -18.5, LRA 20 (big dynamic jump on the voice).
+- **Why it works:**
+  - A tactile "press to start" moment.
+  - The product talks back, which gives it personality.
+  - The neon glow reads premium.
+- **Prompt takeaways:**
+  - Press at 0.0-0.3 s, light on at 0.35 s.
+  - Device voice "deep arcade announcer, vocoder, stadium reverb".
+  - Lens and base ring glowing.
+  - Risk: the light-on not happening (an end still is needed).
+
+### raw_8be6bd4d — BubbleBow Hello Kitty umbrella "The Problem / VS…"
+- **Concept:** problem → solution (fail comedy). Product: Hello Kitty print umbrella. Buyer: Gen-Z kawaii girls.
+- **Hook (0-1.5 s):**
+  - A girl in a full pink Hello Kitty outfit walks in the rain.
+  - Her umbrella flips inside out and she falls onto the wet sidewalk.
+  - Caption "The Problem 😩☔".
+- **Escalation:** 1.9-2.9 s, a box truck drives past and drenches her with a brown wave (peak absurdity).
+- **Solution:** 3.47 s "VS…". POV of the matching sturdy umbrella opening over pink sneakers.
+- **Pacing:** 2 shots (3.47 + 1.52, the recording is cut off). Motion is low in the first second, then the fall and splash.
+- **Look:** a screen recording at 1180x2556 with IG UI. Overcast NYC brownstones, desaturated (40) except the pink.
+- **Sound:** a song (gap undefined because there is digital silence at the end), -16.7 LUFS.
+- **Why it works:**
+  - Slapstick suffering in a cute outfit.
+  - A colour-coded identity product.
+  - The escalation (fall, then splash) adds a second laugh.
+- **Prompt takeaways:**
+  - Fall path: umbrella inverts at 0.8 s, she sits down hard by 1.3 s.
+  - Truck splash wave 1.9-2.5 s covering her.
+  - Risks:
+    - Water physics.
+    - The skirt/fall (nsfw filters).
+    - Consistent print on the umbrella.
+
+### raw_8c8fd4e5 — "Don't show this to grumpy cat fans" office flip figurine (no audio)
+- **Concept:** office prank figurine with a multi-reaction montage. Product: Grumpy Cat vinyl figure that flips middle fingers when the head is pressed. Buyer: office workers and gift buyers.
+- **Hook (0-1.5 s):** POV box cutter slicing a padded mailer at a desk (coffee cup, snowy window). Caption "Don't show this to grumpy cat fans 🤣". The figure's face peeks out at 1.5 s and it is held up at 2.5 s.
+- **Beats:**
+  - 0-3.5 s: unbox.
+  - 3.5-6.53 s: woman on the desk phone pats the head; the arms flip at about 5.3 s; she smirks.
+  - 6.53-9.83 s: break room; a man drinking water spits it out laughing; a woman points.
+  - 9.83-12.5 s: copy-room guy presses it and doubles over laughing. CTA 'Comment "CAT" if you want one 🎁'.
+- **Pacing:** 4 shots, mean 3.1 s (slow, story-like). Motion peaks at 2.5 s (lift) and 7 s (spit).
+- **Look:** realistic office, Christmas garland and poinsettia, soft natural light, saturation 57.
+- **Emotion:** escalating reactions from shot to shot: a subtle smirk → a spit-take → a full belly laugh.
+- **Sound:** none in this file. The reference audio is an a cappella song plus laughs.
+- **Why it works:**
+  - The gift reveal uses a well-known meme character.
+  - Three different reactions are repeated proof that it is funny.
+  - Office relatability.
+  - The comment CTA.
+- **Prompt takeaways:**
+  - Press at X s, arms snap up within 2 frames, and the start still must show the arms down.
+  - Reaction size grows per take.
+  - The spit-take timing.
+  - Risks:
+    - Arms already up before the press.
+    - The figurine floating or oversized.
+
+### raw_8e9f1fec — Sideline Sips "The idea…" ice-in-chair fail
+- **Concept:** idea (fail) vs product. Product: cup warmer that clips into the chair cupholder. Buyer: baseball moms.
+- **Hook (0-2.07 s):** a woman in a pinstripe jersey pours a bag of ice into her camp-chair mesh cupholder at a baseball stadium. Caption "The idea… 😂".
+- **Beats:**
+  - 2.07-6.17 s: can into the ice; the chair tips at about 4.3 s; she falls sideways and ice spills; shocked O face 5.0-6.0 s with dad-type fans behind her.
+  - 6.17-6.97 s: "vs…" POV warmer with a Starbucks "Baseball Momma" wrap.
+  - 6.97-8.13 s: cup in.
+  - 8.13-9.53 s: finger press, red 58C.
+- **Pacing:** 5 shots, mean 1.9 s. Motion peaks at 4.0-4.5 s (the fall, 3.27 px).
+- **Look:** bright stadium daylight, real fans and seats, handheld, saturated (92).
+- **Emotion:** focused, deadpan pouring, then a big "O" shock after the fall. It reads as genuine slapstick.
+- **Sound:** song bed (gap 10.8), -14.4 LUFS, TP -0.3. Character sounds (ice pour, beeps) sit under the music.
+- **Why it works:**
+  - Relatable sports-mom frustration.
+  - The slapstick fall is a clear "problem".
+  - The fix is shown in under 3 s.
+  - Starbucks-style design suits the buyer.
+- **Prompt takeaways:**
+  - Ice falls INTO the cupholder, the bag lifted high.
+  - Chair tips at 4.3 s, she lands by 4.6 s.
+  - Shocked O face held 5-6 s.
+  - The warmer sits sunk in the holder.
+  - Risks:
+    - The fall background changing.
+    - Jersey text.
+    - Display digits.
+
+### raw_9125c72e — "DO NOT let a little SPIDERMAN boy see this" light-up shoes (no audio)
+- **Concept:** a kid wearing light-up shoes in different places. Product: Spider-Man LED sneakers that project a web onto the floor. Buyer: parents of boys aged 2-6.
+- **Hook (0-1.0 s):** a toddler sits on a bed under warm curtain lights, the shoes glowing. He slides down and the first web projects at 1.0 s. Caption "DO NOT let a little SPIDERMAN boy see this… 😱".
+- **Beats:**
+  - 0-2.88 s: bedroom jump-down.
+  - 2.88-5.21 s: dark hallway, low camera following the feet.
+  - 5.21-7.33 s: mall tiles.
+  - 7.33-10.04 s: Christmas tree on carpet.
+  - Every step stamps a red/white web.
+- **Pacing:** 4 shots, mean 2.5 s. Motion rises steadily (0.45 → 2.99) as the walking shots take over. This is a build, not a spike.
+- **Camera:** low, ankle-height follow from behind. Dark ambient light so the glow pops. Very saturated (106).
+- **People:** a toddler with no visible emotion; the shoes are the character.
+- **Sound:** none in the file. In the reference it is a song only.
+- **Why it works:**
+  - The "don't show your kid" warning hook uses reverse psychology.
+  - A licensed hero.
+  - The glow effect looks best in the dark.
+  - Location variety implies he wears them everywhere.
+- **Prompt takeaways:**
+  - Ankle-height camera following the feet.
+  - "Web projects under each foot on every step, light on the floor."
+  - Dim room.
+  - Heels plain red from behind.
+  - Risks:
+    - Badge placement.
+    - The web turning into paint.
+    - Toddler gait.
+
+### raw_b015d460 — PreyBeam "I think I found the best Christmas gift for my DOG"
+- **Concept:** a dog playing with an interactive projector toy. Product: squirrel-chase projector. Buyer: dog owners, Christmas gift.
+- **Hook (0-1.0 s):** couch POV over knees. A black lab dashes after a glowing squirrel across the rug at once; motion is 3.13 px at 0.5 s (the highest early energy in the batch). Caption "I think I found the best Christmas gift for my DOG 🤣👀".
+- **Product shown:** 3.13 s (hand on the blue elephant projector). Light rings appear in frame 0.
+- **Beats:**
+  - 0-3.13 s: chase and sniff hole.
+  - 3.13-4.53 s: hand turns it on, rings fan out.
+  - 4.53-5.33 s: dark beam.
+  - 5.33-6.77 s: two puppies wrestle.
+  - 6.77-8.17 s: red mode.
+  - 8.17-9.57 s: nose in a red hole.
+  - 9.57-11.0 s: squirrel leaps along the hallway baseboard.
+- **Pacing:** 7 shots, mean 1.57 s, each about 1.4 s. Energy is front-loaded.
+- **Look:** evening home, Christmas tree, dim light so the projections glow. Mixed handheld.
+- **Sound:** song bed plus dog sounds (onsets 8.3/s), -15.1 LUFS.
+- **Why it works:**
+  - The dog's genuine chase is irresistible.
+  - The first-person "I found" framing reads as a personal recommendation.
+  - The colour modes are variety.
+  - The Christmas setting gives gift intent.
+- **Prompt takeaways:**
+  - Dog count and scale must match per shot.
+  - The product seen from behind needs a still from the same side.
+  - "Translucent hologram squirrels."
+  - Risks: extra animals, product shape morphing into the reference's elephant.
+
+### raw_b0a5f27c — Diet Soda advent calendar "cola bag cut"
+- **Concept:** ASMR-satisfying unboxing gag with a quoted-caption setup. Product: Coca-Cola advent calendar sealed in a bag of cola. Buyer: soda-loving wives (gift for her).
+- **Hook (0-1.0 s):**
+  - Top-down shot of a vacuum bag full of dark cola with the Coca-Cola calendar inside.
+  - A craft knife moves in.
+  - Caption '"The PERFECT gift for your wife doesn't exi-" 😱', which interrupts itself as a joke.
+  - Whisper hears "Bye." at 0-0.84 s.
+- **Beats:**
+  - 0-1.97 s: knife slices the bag.
+  - 1.97-3.6 s: cola gushes out onto the tablecloth at about 2.8 s (big puddle).
+  - 3.6-5.77 s: film peeled, calendar lifted to the camera.
+- **Pacing:** 3 shots, mean 1.9 s. Motion peaks at the gush (0.86).
+- **Look:** flat-lay with festive props (cans, lemons, ornaments). Very sharp (1387), bright, styled.
+- **Sound:** song plus handling sounds (cut, gush), -15.9 LUFS, TP -0.2.
+- **Why it works:**
+  - A satisfying cut-and-spill.
+  - The cut-off caption meme.
+  - Brand-saturated styling.
+  - A clear gift target (wife).
+- **Prompt takeaways:**
+  - Slice 0.3-0.5 s, gush from 0.6 s, puddle covering the lower third by 1.4 s.
+  - Product readable through the liquid.
+  - Risks: liquid turning opaque and hiding the product, the timing coming late.
+
+### raw_b911e651 — BICE.PUP muscle-arms dachshund city walk
+- **Concept:** a public-reaction montage with a prank costume. Product: muscle-arm middle-finger harness. Buyer: small-dog owners.
+- **Hook (0-1.5 s):**
+  - Elevator doors open on a family; the dachshund walks in with muscle arms flipping the bird.
+  - People point and burst out laughing at about 1.5-2.0 s.
+  - Caption "Perfect gift for a small dog owner 🐶😂".
+- **Beats:**
+  - 0-4.79 s: elevator.
+  - 4.79-7.08 s: subway, passengers howling.
+  - 7.08-8.58 s: POV snowy sidewalk.
+  - 8.58-10.08 s: POV mall crowd.
+  - 10.08-11.58 s: Christmas market, three adults laugh.
+  - 11.58-12.58 s: cobblestone street.
+- **Pacing:**
+  - 6 shots. The first is long (4.8 s); later shots are 1.0-1.5 s.
+  - Motion is near 0.4 for the first 7 s, then the walking POV shots spike (3.8-4.2 px at 7-8.5 s).
+  - The edit speeds up toward the end.
+- **Look:** winter NYC, holiday decor, warm practical lights, many extras. AI-polished but grounded.
+- **Emotion:** big public laughter (hands over mouths, doubling over, pointing). A repeated reaction pattern.
+- **Sound:** a song, -12.4 LUFS, TP +1.0 (hot). Whisper hears only "You".
+- **Why it works:**
+  - The same gag gets repeated proof in 6 places.
+  - The escalating cut rhythm.
+  - A strangers'-reactions trope.
+  - The holiday city setting raises the production value.
+- **Prompt takeaways:**
+  - The leash holder is on camera in shots 1-2.
+  - "Nothing sticks out except the arm harness; arms symmetric."
+  - Write each crowd's reaction onset time.
+  - Risks:
+    - The finger gesture or arm count.
+    - Bystanders frozen or cloned.
+    - Sign/text consistency if adapted.
+
+---
+## Batch patterns
+- **Formats:**
+  - 4/16 are idea/problem vs result: Monster, Sideline idea, BubbleBow, and the two "vs" halves.
+  - 3 are blanket/drop reveals or store rushes: Nike Doomsday, Nike Army, Target CupHug.
+  - 4 are prank/reaction montages: SavagePaws, Grumpy Cat, BICE.PUP, PS5.
+  - 3 are product-in-use showcases: PreyBeam, Spider-Man shoes, VolleyBeam/CourtGlow.
+  - 1 is a satisfying ASMR unbox: cola bag.
+- **The product (or its effect) is visible at 0 s in about 75 % of reels.** The deliberate exceptions are the problem/idea hooks, where the real product appears at 3.5-6.2 s (Monster 3.83, BubbleBow 3.47, Sideline 6.17, VolleyBeam 2.9-5.5).
+- **Hook = motion or chaos in the first 1 s:** sprint, spike into a hutch, fog bag, dog dash (3.1 px), umbrella collapse. The exceptions are the countdown reveals (locked camera, motion 0.1-0.3 px), which hook with suspense and a readable caption instead.
+- **Shot length:**
+  - Mean is 1.6-2.2 s for multi-shot reels; the fastest is Monster at 0.96 s and the slowest the office prank at 3.1 s.
+  - Opening shots often run long (3-4.8 s) to finish the hook story, then the edit speeds up to 1-1.5 s.
+  - Typical total 5-15 s; median about 7 s.
+- **Single-take formats:** the 3-2-1 reveals (5.0-5.3 s, payoff at 3.6-4.3 s, which is about 80 % in) and the truck reaction (6.6 s, payoff laugh at 5.5 s).
+- **Motion profile:** reveals and reactions sit near 0.1-0.4 px, then spike 3-6x at the payoff. Showcases climb steadily (Spider-Man 0.45 → 3.0). Prompts should hold still and then fire, not move evenly.
+- **Camera:**
+  - Almost all are handheld phone, mostly POV or eye height.
+  - Camera shake is 0.05 (locked reveals) to 1.2 (running push-ins).
+  - Low, ankle-height follow for wearables; top-down for unboxing.
+- **Look:**
+  - Saturation 40-106 (median about 76); brand colour carried through the whole palette (Monster green, Dr Pepper burgundy, Hello Kitty pink).
+  - Sharp (lapvar 400-1400).
+  - Dark rooms are used whenever the product glows (projectors, LED shoes).
+  - Realism cues: crowds holding up phones, lived-in props, holiday decor, real venues (stadium, Target, subway).
+- **Emotion:** reactions are big for comedy (spit-takes, head-back laughs, shocked O) but arrive as an ARC: deadpan → grin → laugh over 2-3 s. Countdown hosts are playful and expressive. POV/hand reels carry no face; tattoos or nails give the persona.
+- **Sound:**
+  - 12 of 13 reels with audio sit on a licensed/trending song bed (gap 4.7-10.8 dB, 0 % quiet, 6-8.6 onsets/s).
+  - Speech is rare and short: the 3-2-1 countdown, "What are you doing?", "Hey! No!", the device's "Kick-off" voice.
+  - Loudness -12.4 to -18.5 LUFS (median about -15); several reels peak at or above 0 dBTP, i.e. hot and limited.
+  - Character sounds are mostly buried under the song.
+- **Captions:**
+  - Every reel has a 1-line hook caption, usually ending in 😱/😂/🤣.
+  - Common patterns:
+    - "Don't show this to / DO NOT let X see this…"
+    - "The idea… / vs… / The result"
+    - "X in 1965 vs 2026"
+    - "BRAND x BRAND"
+    - "I think I found the best gift for…"
+    - "Perfect gift for…"
+    - Meme interrupt "doesn't exi-"
+  - Keyword comment CTAs ('Comment "SODA"/"CAT"/"BASKET"') appear in the last 2-3 s or in the description. "Link in bio - 50% OFF".
+- **Collab / identity framing:** 9 of 16 present a fake or real brand collab (Nike x Army, Target x Dr Pepper, Starbucks x CupHug, Monster, Coca-Cola, Hello Kitty, Spider-Man, Grumpy Cat). Identity niches: sports moms, gamers, dog owners, Gen-Z kawaii.
+- **AI-reference risks to protect in remakes:**
+  - Hold beats before reveals and falls (models fire early).
+  - Start and end stills with the same background.
+  - Readable product text (garbled box art in 5+ reels).
+  - Display digits and press-frame accuracy.
+  - Exact animal/person counts.
+  - Prop state continuity (caps, lids, seated cans).

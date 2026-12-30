@@ -1,0 +1,3 @@
+# 720p sequence of 285 frames -> pre.mp4 (Topaz it). Porch = WAN take + synced face crop put back whole; working clips at real speed.
+u="setpts=N/30/TB,scale=720:1280:flags=lanczos,setsar=1,format=yuv420p"
+ffmpeg -v error -y -i w2s.mp4 -i sync.mp4 -i g2.mp4 -i g3.mp4 -i g4.mp4 -i g5.mp4 -filter_complex "[1]setpts=N/30/TB,scale=480:480:flags=lanczos[f];[0]setpts=N/30/TB[b];[b][f]overlay=220:130:eof_action=repeat,trim=end_frame=165,$u[a];[2]$u,trim=end_frame=26,setpts=N/30/TB[c];[3]$u,trim=end_frame=35,setpts=N/30/TB[d];[4]$u,trim=end_frame=33,setpts=N/30/TB[e];[5]$u,trim=end_frame=26,setpts=N/30/TB[g];[a][c][d][e][g]concat=n=5:v=1,setpts=N/30/TB[o]" -map "[o]" -r 30 -c:v libx264 -crf 10 -preset veryfast pre.mp4

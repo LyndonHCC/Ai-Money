@@ -1,0 +1,12 @@
+Walmart countdown speech fix - probe (Dec 7)
+Work dir: /tmp/claude-0/-home-user-Ai-Dropship-/966a26e8-2bf3-5541-94e6-5099e1c5778e/scratchpad/ref6   Analysis files: /tmp/claude-0/-home-user-Ai-Dropship-/966a26e8-2bf3-5541-94e6-5099e1c5778e/scratchpad/ref6/gate/
+ref.mov   HEVC 1180x2556 59.94 fps 5.098 s; AAC 44.1 kHz stereo 5.098 s, start 0 (ORIGINAL AUDIO, the voices to keep)
+clean.mp4 H.264 704x1248 24 fps 5.042 s, no audio (caption-free, same timeline)
+crop.mp4  H.264 720x1280 30 fps 5.10 s, no audio
+r1.mp4    H.264 480x854 30 fps 150 frames 5.00 s, no audio (approved Genjutsu motion)
+Walmart_reveal_FINAL_1080p.mp4 (REJECTED) 1080x1920 30 fps 4.97 s video / 5.00 s audio
+cuts.py clean.mp4: no hard cuts (one continuous handheld take; "background changed" flag = handheld drift, ignore)
+cuts.py rejected final: no hard cuts flagged, but see 08 (crossfade ghost at frames 54-57, splice at 3.80 s)
+Timeline check: motion-energy cross-correlation r1 vs clean.mp4 = -0.03 s (one frame). r1 time 0 == reference audio time 0.
+Reference audio: NO silence anywhere (50 ms envelope -11.7 to -25.8 dBFS). Contains a continuous MUSIC bed (see 02).
+Transcript (faster-whisper medium, content only, times NOT used): "three, two, one, let's see how it comes out!"

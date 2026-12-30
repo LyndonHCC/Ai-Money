@@ -1,0 +1,14 @@
+# Render prompt v3 (Seedance 2.5, omni_reference, 9:16, 4 s, 480p, generate_audio false)
+Start image: PULL still a6e5c765-8556-4ee8-b840-ace47f42d573. Image refs: RUN pose still 2ae7b502-1d23-4d8d-bc2b-792609ffed92, CLOSE-UP still b78dcbb1-2775-4a5b-9e64-64184f6419d3, box d869a2c0-a983-4649-a5bb-1e7ed253e414. No reference clip (it shows people).
+
+One continuous handheld 9:16 phone shot, exactly 4 seconds, no cuts, from inside a shopping cart in a DICK'S Sporting Goods golf aisle. The charcoal cart rail and basket stay sharp and fixed at the bottom of the frame the whole time, with a slight natural handheld bob. The aisle, shelves, signs, small green bay and lighting stay EXACTLY as in the start image for the whole clip; only the woman moves closer. Image 1 (start) = the woman pulling the box from the small green bay. Image 2 = her mid-stride jogging with the box. Image 3 = the close-up, laughing, box pushed to the lens. Image 4 = the tall green VRgolfer window box, must match exactly.
+
+0.0-0.7 s: she finishes sliding the box out of the bay with both bare hands, holds it at chest height and looks DOWN at it, focused, neutral face, feet flat. An open EMPTY gap stays in the bay for the rest of the shot.
+0.7-1.0 s: she turns toward the camera, head lifting.
+1.0-2.0 s: she JOGS to the cart: about 4 quick bouncy steps in 1.0 second, covering about 4 meters of aisle, one foot always planted, torso leaning slightly forward, ponytail bouncing, the box hugged against her chest and tilted. Eyes on the lens from 1.0 s. A small smile appears at 1.2 s and grows to a big open smile with bright eyes by 2.0 s. She grows steadily larger in frame; no cut, no jump.
+2.0-2.5 s: she arrives at the cart, slows, and rotates the box so its front with the window and club faces the lens, tilted slightly left, big smile.
+2.5-4.0 s: she extends the box smoothly toward the lens until it fills the left and center of the frame, her face in the top right with a wide happy laugh from about 2.8 s, eyes on the lens, never hidden by the box.
+
+She never sprints with big arm swings, never jumps, never looks away after 1.2 s. Natural slim athletic legs, anatomically correct, no crossed or doubled legs.
+SET: only ONE small bay (two columns by three rows) holds the green boxes, under the black VIRTUAL REALITY sign; all other shelves hold different real golf products; second sign GOLF CLUBS; banner reads exactly "DICK'S SPORTING GOODS"; three small shoppers far down the aisle, each doing something different, mostly open floor. No other green boxes anywhere. The background does not change.
+Real handheld phone footage, not AI-generated, soft flat store light, muted natural color, natural skin texture, natural motion with real weight and natural motion blur on the feet only, sharp deep focus, five fingers per hand, no morphing or warping, product identical in every frame. No on-screen text, no captions, no watermark, no music.
