@@ -11,7 +11,9 @@ Layout reference: coachcups.shop product page. Our own brand, copy, photos and c
 - Section and template are saved on theme 192372670700, waiting for `theme_publish`.
 - Checked: phone and desktop screenshots inside Shopify; Shopify's own order calculation gives $59.99, $99.99, $139.99; cart buttons only against the stand-in cart.
 - Still to do: test the real cart once the password is off or known, publish. To change the page, edit the source, build, then write both files to the theme and compare md5.
-- FAQ links only to the contact page. Add shipping and return policy links after those policies exist.
+- The last FAQ answer links to the contact page now. Shipping and return policy links appear by themselves once those policies exist.
+- `shopify/index.json` is the same page as a home page. Not installed: the home page is still Shopify's default.
+- `shopify/rodeo-product.csv` and the hand-made theme zip are replaced by this install. Do not import or upload them: the product already exists.
 - Add-ons are off. If confirmed: create them as products, pick them in the section, add an FAQ question.
 
 Left out from the reference: "20 left" (shows only from real stock of 20 or fewer), its reviews (review blocks are ready for real ones), its inflated compare-at prices, free shipping claim (not confirmed).

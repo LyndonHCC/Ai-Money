@@ -1,0 +1,121 @@
+{
+  "sections": {
+    "main": {
+      "type": "rodeo-cup",
+      "blocks": {
+        "b1": {
+          "type": "inside",
+          "settings": {
+            "title": "A keepsake gift box",
+            "text": "Cowhide print with stitched leather-look edges."
+          }
+        },
+        "b2": {
+          "type": "inside",
+          "settings": {
+            "title": "A cotton dust bag",
+            "text": "Drawstring top, big enough for the whole cup."
+          }
+        },
+        "b3": {
+          "type": "inside",
+          "settings": {
+            "title": "The tumbler",
+            "text": "Handle, see-through lid, straw and leather-look tag."
+          }
+        },
+        "b4": {
+          "type": "inside",
+          "settings": {
+            "title": "The fringe bag topper",
+            "text": "Sits right on the straw, turquoise stone and all."
+          }
+        },
+        "b5": {
+          "type": "reason",
+          "settings": {
+            "title": "Cowhide all over",
+            "text": "Brown and cream, like your favorite boots.",
+            "image": "shopify://shop_images/rodeo-r-hide.jpg"
+          }
+        },
+        "b6": {
+          "type": "reason",
+          "settings": {
+            "title": "Tooled floral band",
+            "text": "With a silver and turquoise concho.",
+            "image": "shopify://shop_images/rodeo-r-band.jpg"
+          }
+        },
+        "b7": {
+          "type": "reason",
+          "settings": {
+            "title": "Stitched handle",
+            "text": "Saddle tan with contrast stitching.",
+            "image": "shopify://shop_images/rodeo-r-handle.jpg"
+          }
+        },
+        "b8": {
+          "type": "reason",
+          "settings": {
+            "title": "Fringe bag topper",
+            "text": "A tiny western purse for your straw.",
+            "image": "shopify://shop_images/rodeo-r-topper.jpg"
+          }
+        },
+        "b9": {
+          "type": "reason",
+          "settings": {
+            "title": "Ready to gift",
+            "text": "It comes in its own box, so skip the wrapping paper.",
+            "image": "shopify://shop_images/rodeo-r-box.jpg"
+          }
+        },
+        "b10": {
+          "type": "question",
+          "settings": {
+            "title": "What comes in the box?",
+            "text": "<p>One tumbler with its lid, straw, fringe bag topper and tag, packed in a cotton dust bag inside the Rodeo gift box. Pick Buy 2 or Buy 3 and you get two or three complete sets.</p>"
+          }
+        },
+        "b11": {
+          "type": "question",
+          "settings": {
+            "title": "How do I look after the cowhide finish?",
+            "text": "<p>Wipe it gently with a soft damp cloth. Skip scrubbing pads and rough cleaners.</p>"
+          }
+        },
+        "b12": {
+          "type": "question",
+          "settings": {
+            "title": "Where do I find shipping and return details?",
+            "text": "<p>Message us with any question, before or after you order.</p>",
+            "links": true
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "product": "rodeo-cowhide-tumbler",
+        "timer_image": "shopify://shop_images/rodeo-hide-texture.jpg",
+        "video": "shopify://files/videos/rodeo-unboxing.mp4"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

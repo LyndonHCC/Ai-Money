@@ -1,6 +1,9 @@
 {%- comment -%} Rodeo cowhide tumbler: full product page. Bundles = the product's variants in order (Buy 1, Buy 2, Buy 3). {%- endcomment -%}
 {%- liquid
   assign s = section.settings
+  if s.product != blank
+    assign product = s.product
+  endif
   assign cur = cart.currency.iso_code
   assign first = product.variants.first
   assign best = 0
@@ -13,6 +16,7 @@
     endif
   endfor
 -%}
+{%- if product != blank -%}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rye&family=Zilla+Slab:wght@600;700&display=swap">
 {%- if s.hide_header -%}<style>.shopify-section-group-header-group{display:none!important}</style>{%- endif -%}
 <style>
@@ -94,7 +98,7 @@
       {%- if s.video != blank -%}{{ s.video | video_tag: autoplay: true, loop: true, muted: true, controls: true, image_size: '720x' }}{%- endif -%}
       <ul>{%- for b in section.blocks -%}{%- if b.type == 'inside' -%}<li {{ b.shopify_attributes }}><strong>{{ b.settings.title | escape }}</strong>{{ b.settings.text | escape }}</li>{%- endif -%}{%- endfor -%}</ul></div></section>
     <section class="rc-card"><h2>{{ s.why_title | escape }}</h2><div class="rc-why">{%- for b in section.blocks -%}{%- if b.type == 'reason' -%}<article {{ b.shopify_attributes }}>{%- if b.settings.image != blank -%}<img src="{{ b.settings.image | image_url: width: 640 }}" alt="" width="640" height="480" loading="lazy">{%- endif -%}<h3>{{ b.settings.title | escape }}</h3><p>{{ b.settings.text | escape }}</p></article>{%- endif -%}{%- endfor -%}</div></section>
-    <section class="rc-card"><h2>Frequently asked questions</h2>{%- for b in section.blocks -%}{%- if b.type == 'question' -%}<details {{ b.shopify_attributes }}><summary>{{ b.settings.title | escape }}</summary><div>{{ b.settings.text }}</div></details>{%- endif -%}{%- endfor -%}</section>
+    <section class="rc-card"><h2>Frequently asked questions</h2>{%- for b in section.blocks -%}{%- if b.type == 'question' -%}<details {{ b.shopify_attributes }}><summary>{{ b.settings.title | escape }}</summary><div>{{ b.settings.text }}{%- if b.settings.links -%}<p>{%- if shop.shipping_policy != blank -%}<a href="{{ shop.shipping_policy.url }}">Shipping policy</a><br>{%- endif -%}{%- if shop.refund_policy != blank -%}<a href="{{ shop.refund_policy.url }}">Return policy</a><br>{%- endif -%}{%- if pages.contact != blank -%}<a href="{{ pages.contact.url }}">Contact us</a>{%- endif -%}</p>{%- endif -%}</div></details>{%- endif -%}{%- endfor -%}</section>
   </div>
   <div class="rc-stick" data-stick><div><span data-sname>{{ first.title | escape }}</span><big data-sprice>{{ first.price | money }}</big></div><button type="button" class="rc-buy" data-sbuy{% unless product.available %} disabled{% endunless %}>Add to cart</button></div>
   <dialog class="rc-draw" aria-label="Your cart"><header><h2>Your {{ s.brand | escape }} cart</h2><button type="button" data-close aria-label="Close cart">&times;</button></header><div class="rc-lines" data-lines></div>
@@ -129,6 +133,7 @@ document.querySelectorAll('.rc:not([data-ready])').forEach(rc=>{rc.dataset.ready
   new IntersectionObserver(([e])=>$('[data-stick]').classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe($('[data-main]'));
 });
 </script>
+{%- endif -%}
 {% schema %}
 {{SCHEMA}}
 {% endschema %}
