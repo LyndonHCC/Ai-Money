@@ -182,7 +182,7 @@ Ask the user for these in the first session and keep them current.
 - **Voices:** character, model, voice ID, settings, approved sample file, permission if cloned.
 - **Brands and songs we may use:** permission confirmed by the user, with the date.
 - **Stores:** domain, live theme, prices, supplier. Check the connected store before every edit.
-  - findcentral.live (qziemd-un.myshopify.com), Shopify, Horizon 4.5.1, live theme id 192372670700. New store, still behind its password page on Dec 30, 2026. Product: Rodeo Cowhide Tumbler, page files in `stores/rodeo-cup/`. Prices approved by the user Dec 30, 2026: Buy 1 $59.99 (was $69.99), Buy 2 $99.99 (was $139.98), Buy 3 $139.99 (was $209.97). Add-ons not confirmed yet. Install waits on the Shopify connector sign-in. The user asked to put it live once finished.
+  - findcentral.live (qziemd-un.myshopify.com), Shopify, Horizon 4.5.1, live theme id 192372670700. New store, still behind its password page on Dec 30, 2026. Product: Rodeo Cowhide Tumbler, page files in `stores/rodeo-cup/`. Prices approved by the user Dec 30, 2026: Buy 1 $59.99 (was $69.99), Buy 2 $99.99 (was $139.98), Buy 3 $139.99 (was $209.97). Add-ons not confirmed yet. Connector sign-in failed Dec 30 (it connects without asking for a store), so the user was given a theme zip and product CSV to upload by hand; see that README. The user asked to put it live once finished.
 - **Budget:** credits per video, per week.
 - **House rules:** captions, music, video length, anything never to show.
 
