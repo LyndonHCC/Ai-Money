@@ -9,8 +9,8 @@ Layout reference: coachcups.shop product page. Our own brand, copy, photos and c
 ## In Shopify (Dec 30, 2026)
 - Product `gid://shopify/Product/15782898008300`, handle `rodeo-cowhide-tumbler`. Files are uploaded as `rodeo-<name>`.
 - Section and template are published on theme 192372670700 (Dec 30, 2026, user said yes).
-- Checked: phone and desktop screenshots inside Shopify; Shopify's own order calculation gives $59.99, $99.99, $139.99; cart buttons only against the stand-in cart.
-- Still to do: test the real cart once the password is off or known. To change the page, edit the source, build, then write both files to the theme and compare md5.
+- Checked: phone and desktop screenshots inside Shopify; Shopify's own order calculation gives $59.99, $99.99, $139.99; the live cart gives the same three prices on phone and desktop sizes.
+- Still to do: one checkout test on a phone. To change the page, edit the source, build, then write both files to the theme and compare md5.
 - The last FAQ answer links to the contact page now. Shipping and return policy links appear by themselves once those policies exist.
 - `shopify/index.json` is the same page as a home page. Not installed: the home page is still Shopify's default.
 - `shopify/rodeo-product.csv` and the hand-made theme zip are replaced by this install. Do not import or upload them: the product already exists.
