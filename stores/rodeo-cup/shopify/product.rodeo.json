@@ -35,35 +35,40 @@
           "type": "reason",
           "settings": {
             "title": "Cowhide all over",
-            "text": "Brown and cream, like your favorite boots."
+            "text": "Brown and cream, like your favorite boots.",
+            "image": "shopify://shop_images/rodeo-r-hide.jpg"
           }
         },
         "b6": {
           "type": "reason",
           "settings": {
             "title": "Tooled floral band",
-            "text": "With a silver and turquoise concho."
+            "text": "With a silver and turquoise concho.",
+            "image": "shopify://shop_images/rodeo-r-band.jpg"
           }
         },
         "b7": {
           "type": "reason",
           "settings": {
             "title": "Stitched handle",
-            "text": "Saddle tan with contrast stitching."
+            "text": "Saddle tan with contrast stitching.",
+            "image": "shopify://shop_images/rodeo-r-handle.jpg"
           }
         },
         "b8": {
           "type": "reason",
           "settings": {
             "title": "Fringe bag topper",
-            "text": "A tiny western purse for your straw."
+            "text": "A tiny western purse for your straw.",
+            "image": "shopify://shop_images/rodeo-r-topper.jpg"
           }
         },
         "b9": {
           "type": "reason",
           "settings": {
             "title": "Ready to gift",
-            "text": "It comes in its own box, so skip the wrapping paper."
+            "text": "It comes in its own box, so skip the wrapping paper.",
+            "image": "shopify://shop_images/rodeo-r-box.jpg"
           }
         },
         "b10": {
@@ -76,22 +81,15 @@
         "b11": {
           "type": "question",
           "settings": {
-            "title": "Can I add a gift or a warranty?",
-            "text": "<p>Yes. Tick any extra under your bundle before you add it to your cart.</p>"
+            "title": "How do I look after the cowhide finish?",
+            "text": "<p>Wipe it gently with a soft damp cloth. Skip scrubbing pads and rough cleaners.</p>"
           }
         },
         "b12": {
           "type": "question",
           "settings": {
-            "title": "How do I look after the cowhide finish?",
-            "text": "<p>Wipe it gently with a soft damp cloth. Skip scrubbing pads and rough cleaners.</p>"
-          }
-        },
-        "b13": {
-          "type": "question",
-          "settings": {
-            "title": "Where do I find shipping and return details?",
-            "text": "<p>See our <a href=\"/policies/shipping-policy\">shipping policy</a> and <a href=\"/policies/refund-policy\">return policy</a>, or <a href=\"/pages/contact\">contact us</a> about your order.</p>"
+            "title": "How do I get help with my order?",
+            "text": "<p><a href=\"/pages/contact\">Send us a message</a> and we will get back to you.</p>"
           }
         }
       },
@@ -107,10 +105,12 @@
         "b9",
         "b10",
         "b11",
-        "b12",
-        "b13"
+        "b12"
       ],
-      "settings": {}
+      "settings": {
+        "timer_image": "shopify://shop_images/rodeo-hide-texture.jpg",
+        "video": "shopify://files/videos/rodeo-unboxing.mp4"
+      }
     }
   },
   "order": [
