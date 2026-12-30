@@ -2,23 +2,22 @@
 
 Status Dec 30, 2026: stills made (`storyboard.jpg`), waiting for the user's yes on stills and credits. No video rendered yet. Product: `products/rodeo-cup/`.
 
-## AI references (use these; plays read from TikTok on Dec 30, 2026)
-The user wants AI-made product posts only. "AI" = TikTok's own AI label is on the post. Clips not watched yet: the video files cannot be opened from this environment, the user has to upload them.
+## AI references: Instagram and Facebook only (plays read Dec 30, 2026)
+The user wants AI-made product posts, found on Instagram or Facebook only. The clips have not been watched yet: they cannot be opened from this environment, the user has to upload them. AI is not marked in Facebook or Instagram data. Howdy Cozy sells the same boots on a TikTok page where 16 of its top 25 posts carry the AI label; the other pages are not confirmed.
 
-| Concept | Plays | Length | AI label | Post |
-|---|---|---|---|---|
-| Faint, cup | 4.6K | 14 s | yes | tiktok.com/@dailysiplab/video/7682674288003910942 "She fainted over a cup" |
-| Shock in the aisle | 11.4K | 11 s | yes | tiktok.com/@howdycozy/video/7706201970280942861 "dropped my whole coffee in the middle of the store" |
-| Run, cowgirl | 5.8K | 13 s | yes | tiktok.com/@howdycozy/video/7705831902724246797 "the way I RAN" |
-| Chase, cup | 338.2K | 15 s | yes | tiktok.com/@dailysiplab/video/7683424301164317983 "now you're being chased for it" |
-| Fight over it, cup | 29.9K | 15 s | yes | tiktok.com/@dailysiplab/video/7686017157213293854 "every woman for herself" |
-| Staff show | 64.2K | 10 s | yes | tiktok.com/@howdycozy/video/7706573607773818126 "the staff knew exactly what they were doing" |
-| Western gift | 669.0K | 15 s | yes | tiktok.com/@cranberrykeeps/video/7687377073068920094 "Send this to your Mom" |
-| Western find | 635.1K | 16 s | yes | tiktok.com/@countryvinyls/video/7678523269233921311 "I'm actually surprised I found this!!" |
-| Comment keyword | 533.5K | 12 s | yes | tiktok.com/@rodeoride0/video/7705956536530652447 "Comment RIDE if you need one" |
-| Don't let them see | 132.9K | 8 s | yes | tiktok.com/@lorancebuckles/video/7696203036351286541 "DONT let them see this" |
+| Concept | Plays | Length | Post |
+|---|---|---|---|
+| Faint into his arms | 48K | 13 s | facebook.com/reel/1217317440619153 Howdy Cozy Boots, "Grandma took one look at these and fainted right into Grandpa's arms" |
+| Faint | 6.4K | 12 s | facebook.com/reel/1565324632319488 Howdy Cozy US, "He saw these before I did and went straight down" |
+| Faint at Costco | 6.3K | 11 s | facebook.com/reel/1159641626951192 PawStep.us, "She literally fainted when she saw these" |
+| Everyone drops their coffee | 40K | 12 s | facebook.com/reel/1096817630059880 Howdy Cozy Boots, "we all dropped our coffee for these" |
+| Drops coffee, cowhide tumbler | 763 | 12 s | facebook.com/reel/1696804245238424 CowgirlCup, "dropped her coffee when she saw these shelves" |
+| Store goes wild at a reveal | 37K | 12 s | facebook.com/reel/2391251161705385 Howdy Cozy Boots, "the whole store lost it when they pulled that blanket" |
+| Run / rush | 295 | 10 s | facebook.com/reel/1684748026504632 Howdy Cozy Boots, "black friday moms don't play". No strong run example exists there |
+| Mug page | 5.9M | 16 s | instagram.com/reel/DgMeb8kiFfv lawmugs.shop, "Comment Law if you need this for Christmas" |
+| Horse gift page | 4.8M | 18 s | instagram.com/reel/DeZ_btkyQYA equiglow.us, "Comment HORSE to get yours" |
 
-No AI product post with a carry-out was found, so concept 3 has no AI reference.
+Proposed four: faint into his arms, everyone drops their coffee, store reveal under a blanket, the run. Carry-out and standoff have no match and would be dropped.
 
 ## Older proof, real people (do NOT base our videos on these)
 Picked from captions, tags, lengths and press reports. The clips themselves could not be opened from this environment, so beat timings below are ours, not copied from them. Watch the four marked * before the stills are made.
