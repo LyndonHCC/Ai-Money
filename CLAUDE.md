@@ -7,6 +7,10 @@ This file loads at the start of every session. It holds the working method for t
 - When the user gives a new preference, corrects something or approves a method, add it here the same day, commit and push. Do not wait to be asked. Replace the old rule instead of adding a second one that contradicts it.
 - Keep this file for rules. Put per-video notes (job IDs, prompts, timings) in `jobs/<video>/README.md`, and repeatable video formats in `concepts/<name>/BLUEPRINT.md`.
 - If a rule here conflicts with the user's latest instruction, the user wins.
+- **Companion repository in every session (user rule, Dec 30, 2026).** The user wants their dropshipping repository available in every session. If no folder matching `ai-dropship*` sits next to this one, attach it at the start: `list_repos` with the query `dropship`, then `add_repo` with read access, then the clone command it returns. If that fails, tell the user in one line and carry on.
+  - Its `CLAUDE.md` is over 500 KB: search it (`grep -n '^## '`) and read only the section that fits the task. Never load it whole.
+  - It covers other products and stores. Where its rules differ from this file, this file wins. Its brand and licensed-character projects still need permission (section 2).
+  - It is private and this repository is public: never copy its files, text or owner name into this one without the user's yes. Never push to it unless the user asks.
 - Read on demand:
   - `library/reference-study/lipsync-study.md` before any shot where a visible face speaks, laughs or counts
   - `library/reference-study/voice-study.md` before making any voice
