@@ -1,0 +1,189 @@
+# Video ad production: project memory
+
+This file loads at the start of every session. It holds the working method for turning a reference video (or an idea) into a finished vertical ad with our own characters and product. The rules came out of a few hundred renders; most of them exist because the opposite was tried and rejected.
+
+## 0. How to use this memory
+- First session in a new repo: do the "First-run setup" in `START_HERE.md`, then fill in section 14 with the user.
+- When the user gives a new preference, corrects something or approves a method, add it here the same day, commit and push. Do not wait to be asked. Replace the old rule instead of adding a second one that contradicts it.
+- Keep this file for rules. Put per-video notes (job IDs, prompts, timings) in `jobs/<video>/README.md`, and repeatable video formats in `concepts/<name>/BLUEPRINT.md`.
+- If a rule here conflicts with the user's latest instruction, the user wins.
+- Read on demand:
+  - `library/reference-study/lipsync-study.md` before any shot where a visible face speaks, laughs or counts
+  - `library/reference-study/voice-study.md` before making any voice
+  - `library/environments/<place>.md` before making or judging a still set in that place
+  - `library/reference-study/README.md` for what makes reference ads work, with benchmark numbers
+  - `hooks/README.md` for opening ideas
+
+## 1. Accounts and models
+| Job | Model (Higgsfield connector) | Notes |
+|---|---|---|
+| Stills, edits of real frames | `gpt_image_2_6` | Default. Keeps the framing best. High quality and 2k when text must be readable |
+| Stills it refuses or drifts on | `nano_banana_2`, `seedream_5_5` | Seedream needs `aspect_ratio: "9:16"` or it returns landscape |
+| Body motion copied from a clip | Genjutsu: `hf_mult_motion_control_flash` (up to 15 s) or `hf_mult_motion_control` | Resolution "480p". Reference clip = motion, our stills = look |
+| Speech, lips, new actions | WAN 2.7: `wan2_7` | 2 s minimum. Start image, end image, audio reference |
+| Removing captions and app UI | `flux_3_video_edit` | About 1 credit a second, 15 s maximum |
+| Voices | WAN native audio, `seed_audio_1_5`, `text2speech_v2`, `elevenlabs_v4` | See section 7 |
+| Upscale to 1080p | `upscale_video`, provider topaz | Once, at the end |
+| Sounds | `search_sound_effects`, `download_sound_effect`, `separate_stems` | |
+
+- Model names and prices change. Check `models_explore` if a name fails, and run the matching `estimate_*_cost` before the first use of any model. One untested model once cost 256 credits.
+- If a filter refuses something, use honest wording, change the staging or try another suitable model. Never disguise a licensed character or a real person to get past a filter. Tell the user what was blocked.
+
+## 2. Rights and honesty
+- Characters are our own originals. Never recreate a recognizable real person from a reference.
+- Brand names, team logos, licensed characters and songs need the user's own permission or licence. Ask once per brand and record the answer in section 14. Otherwise use plain, unbranded versions.
+- Clone a voice only when that person has agreed. Otherwise cast an original voice that fits the character. Keep a reference's own audio only if the user has the right to use it.
+- No fake reviews, ratings, sales counters or "only 3 left". Never show a product feature the real product lacks.
+- Turn on the platform's AI label for realistic AI video.
+
+## 3. The workflow, in order
+1. **Intake.** Ask only what is missing: the product and exact variant, what changes from the reference, who speaks and what they say, sound (silent, speech, scene sounds, song), and a credit limit.
+2. **Study the reference** (section 4) before spending anything.
+3. **Stills**, one per take, checked by `realism-check`.
+4. **One approval message** with the stills, the line sheet, the voice samples if someone speaks, and the credit estimate plus 20 percent for fixes. The user's yes covers everything inside that cap. Do not ask again between steps.
+5. **Render** the riskiest take first, then the rest together.
+6. **Check** every render yourself (section 9). Fix in ONE grouped pass.
+7. **Finish**: join, grade, sound, upscale, final checks, deliver.
+8. **Save** what was learned and push.
+
+Stop and ask only when the cap would be exceeded, a new character, voice or product look needs approval, a fact cannot be verified, or something is hard to undo.
+
+### Size the effort to the shot
+| Tier | What | How |
+|---|---|---|
+| 1 Light | Hands, product, close-ups, no face or small text | Quick check yourself, 1 render at 480p |
+| 2 Standard | People, no readable small text, no speech | `realism-check` once per batch, 2 renders at 480p |
+| 3 Full | Speech, crowds, readable text, venues, logos | All gates, 3 to 4 renders, 720p for the opening or the detailed shot only |
+
+At most 2 review rounds per still. After that, show the user the best option and name the flaw.
+
+## 4. Study the reference first
+1. Work on a constant-frame-rate copy (screen recordings vary). Crop away the app UI, but never crop through a face: use the caption-removal model for overlays near a face.
+2. Find cuts with `tools/video_qa/cuts.py`, and also scan frame differences: hidden jump cuts are common.
+3. Look at 10 fps sheets of the whole clip, 20 fps on fast moments. Never plan from a 1 fps glance.
+4. Write the take table: start and end frame, camera angle and distance, which side of the product is seen, exact number of people and animals and their size in frame, what is visible in the first frame, and each prop's state.
+5. Write every movement as a path with numbers: "arm sweeps flat to the left behind the headrest, 3.45 to 3.95 s, then lets go". Never a bare verb such as "tosses". Measure walking and running: about 2 steps/s is walking, 3.4 is running.
+6. Write the emotion at its REAL size. It is nearly always small and casual. Side-by-side face crops beat memory.
+7. Transcribe the whole clip, including under the music: separate the vocals first, then transcribe in short windows. A song often hides a spoken line. List quiet sounds too (sighs, splashes, laughs) and ask the user what they hear before calling a clip "music only".
+8. Map who says each word by looking at everyone's mouth, not by pitch alone.
+9. Find the cause of each action (she presses the tape to hold it, she is not patting it).
+
+**Cleaning.** Send the clip silent to `flux_3_video_edit` with: "Remove all captions, text, usernames and the small app logo icon from the video, restoring the background behind them. Change nothing else." Do not name body parts (false nudity flags). Then compare clean and raw frame by frame through every action: the cleaner has erased a thrown egg, a bank card and a green screen tick. If the action is damaged, use the raw frames there. Small leftover icons can be removed locally from a clip that is only used for motion.
+
+## 5. Stills
+- **Edit a real frame, do not imagine a scene.** "Keep this exact photo, same camera, people and poses; change ONLY ..." Scenes invented from text look like AI. New places are edits of an approved still.
+- One start still per take, matching the take's FIRST frame: same camera, distance, crop, number of people and animals, positions and scale. Nothing visible that has not appeared yet. Nobody cropped at the edge by accident.
+- Add an end still when something changes state: a light turns on, a lid comes off, an umbrella opens, a box is held up.
+- **Start and end stills are edits of each other.** Compare them side by side: floor, walls, signs, props, clothes details, crowd. Anything that differs will morph or pop in mid-shot.
+- Show the product from the same side and at the same size as in the reference, and attach the product image. If the reference sees it from behind, so must we, or the model turns it into the reference's product.
+- Do not attach a close-up portrait to a wide shot: it inflates the person.
+- Same character everywhere: attach the approved face and body pictures each time, build from the best approved still, then crop all faces side by side. To change someone's build, start from a still that already has the right build.
+- Clothes: front and back the right way round, same outfit, jewelry and shoes in every still.
+- Real encounters: the speaker looks at the other person's eyes, both stand at the same depth, the listener reacts.
+- Small fixed props keep the same spot in every still. Measure it.
+- Text in the scene: few, short, large words. Check every letter at full size. Never paint text on afterwards; regenerate the still.
+- Look: ordinary people, natural skin, flat daylight or store light, deep focus, muted color. No glossy skin, no HDR, no blurred backgrounds.
+- Stores: our product fills one small bay or endcap, with other products around it. A box taken from a shelf leaves a gap.
+- Animals: a real mouth for the breed. Tongue out means an open jaw and a broad, wet tongue, never a pink nub from a closed mouth.
+- Liquids: do not fill to the brim, and make the surface move.
+- After one refusal with softer wording, switch model instead of retrying the same one.
+
+## 6. Motion
+**Use Genjutsu when the reference already contains the movement.** One render per take, driven by the cleaned take. One continuous shot can be one render.
+- Cut takes a few frames inside the cuts. Pad takes under 3 s by holding the last frame (`tpad=stop_mode=clone`), then trim the result back to the real length.
+- It plays at real speed and pads the end, usually to 4 s. Trim from the start. Never speed clips up.
+- It copies the driver's shapes. If our product's shape or the wanted action differs a lot, first edit that object in the driver clip, or use WAN for that take.
+- It does not create new effects and does not reliably copy small mouths.
+- It copies any glitch, haze or leftover text in the driver.
+- Name the key props, clothes and printed words in the prompt, and say what they must never become. Unnamed things get replaced.
+- Check the first 10 to 15 frames for traces of the reference's product, people or room.
+
+**Use WAN 2.7 when the movement is new, or someone speaks.** Start image, usually an end image, 2 to 4 s, at least 2 takes.
+- For breaking, splashing or bursting, a start image alone often works better. For a hard moment, edit a frame that already shows the impact and start the second piece there.
+- For a walk-by, give a start still at one side and an end still at the other.
+- "Tripod, locked camera, no zoom" keeps the framing. Scan every WAN clip for hidden camera jumps and brightness dips.
+- Reactions: small, building over about a second, with blinks. No extreme end picture, no frozen frames.
+- Entrances join better when rendered backwards from the talking clip's first frame and then reversed.
+
+**Prompt order:** (1) camera and what must not change, (2) cast with exact counts, (3) product and props, fixed in place, (4) timed beats with paths and real-size emotion, (5) a short list of what must not happen. A negative line cannot fix a problem that is in the still.
+
+**Order of cause and effect:** the object lands, then the thing breaks. Props keep the same size and state (a cap that came off stays off).
+
+## 7. Voices
+- Show the script as text first, then voice samples, then make the video. The user's ear decides.
+- Cast by role: age, accent, energy, distance from the phone, and a pitch range. Men about 95-150 Hz calm, women 170-250, teen boys 140-260, children 230-330; shouting is higher. Models drift too high when told "excited" or "shouting".
+- Good sources: WAN native voice made together with the lips; `seed_audio_1_5` with a description of the person; one take per character holding all their lines.
+- Look up the exact model, settings and tag of an approved voice before making new lines with it. Another variant of the same voice can sound flat.
+- Avoid: converting one gender's delivery into another, pitch shifting, stitching single words, "low" or "quiet" tags (they whisper), stretching words, tempo changes over about 1.15x.
+- Phone realism: gentle high-pass and low-pass, a little room, more room and lower level for a far voice, natural breaths. Never digital silence between words, never a hiss bed.
+- Run `tools/video_qa/voice_metrics.py` and transcribe the result: the words must match the script exactly.
+
+## 8. Lip sync
+Use the `lipsync-check` agent before and after every talking shot. The short version:
+1. Every visible speaker needs a lip pass, side characters included. If our line differs from the reference's line, copied mouth movement never matches.
+2. Face at least 7 percent of the frame width, better 14 or more, turned toward the camera. If the action needs a wide shot, cut to a closer one for the line. A hidden mouth cannot be synced: say so and offer a new pose.
+3. Give WAN a clean voice file with ONLY that speaker, 2 s or longer, no music and no other voices.
+4. Use our own frames as start and end images, and splice whole frames. Never paste a mouth onto another face.
+5. Mouth state: lips closed in an image that sits in silence; mouth open mid-word in an image that sits inside the line. A closed end picture stops the talking after the first word.
+6. Prompt: the exact words once, talking continuously, lips closing on b, m and p, small to medium openings, then a separate silent beat with a still mouth. No "shouting", "wide" or "squinting".
+7. Long lines drift into a grin: one piece per sentence, 2 to 4 s. Start the next on the last frame of the previous.
+8. Two or three takes. Judge with `lipcheck.py`, `mouthcover.py`, `lipstuck.py` AND by looking at the mouth strip. No single number picks a take.
+9. Crowds that count or cheer must visibly mouth it too.
+10. A dedicated lip tool (`sync_so`) is the fallback when the body motion must stay untouched: run it on a tight enlarged crop or short clip, then check that the mouth really changed.
+11. Animal sounds get their own piece, never shared with a person's words.
+12. Once the user approves a lip take, never re-roll it to fix something else.
+
+## 9. Checks before the user sees anything
+- Agents: `render-gatekeeper` before rendering, `realism-check` on stills, `lipsync-check` on speech, `human-eye` on every render, `sound-check` or `sound-match` for audio, `prompt-director` for a full master sheet on hard jobs. Run independent ones in parallel, act on their reports yourself, and verify surprising claims.
+- Look at frames at full size inside each take, not only small contact sheets.
+- Go through: number of people and animals in every frame, first 15 frames, every seam, hands, faces side by side, product shape and spelling, clothes text, fixed props, floor and walls, splashes frame by frame, corners and the old caption area.
+- Compare motion side by side with the reference: same moves, same order, natural speed.
+- Fix order: trim or shift, then regenerate the take, then raise the resolution. Fix defects at the source by regenerating, not with local patches. Splicing whole takes or whole frames is fine.
+- Report honestly: what was measured, what was only looked at, what is still weak. You cannot hear, so ask the user to listen once.
+
+## 10. Joining and finishing
+- Keep one frame rate for the whole video, preferably the renders' native 30 fps. Do not use motion interpolation on hands, thrown objects or moving backgrounds: it tears them into blocks.
+- Never shrink a 720p piece to 480p before upscaling. Assemble at the highest native size.
+- Light grade: `eq=contrast=0.97:saturation=0.9:gamma=1.02`. No added grain before the upscale.
+- Topaz to 1080p once, then H.264 High, yuv420p, AAC, faststart. It returns HEVC, which some phones will not play. It can say "queued" after it has finished, so check the result.
+- Encode the picture alone, then add the audio with `-c copy`. Check both stream lengths and the frame count.
+- Default 9:16, 1080x1920, about the reference's own length (ads work best around 8 to 15 s).
+
+## 11. Sound
+- Sound is a choice, not a default. Ask at intake.
+- Target for finished videos with sound: -14 LUFS, true peak under -1 dBTP. Use a fixed gain plus a limiter, not single-pass loudnorm, which pumps quiet sounds.
+- Fill gaps with real recordings of that place, 12 to 18 dB under the main sounds. If the user wants a song only, add nothing else.
+- Place each effect by its own measured peak on the exact frame of the event. A sound with no visible cause, or an action with no sound, reads as fake.
+- Check what a sound is made of before replacing it. A "glass" crash in one reference was a wooden thud.
+- Tool or pouring sounds sit 9 to 11 dB under a song with singing.
+- With a song, the beat drop lands on the product reveal and later cuts land on beats.
+- Run `silencedetect` on every final and look at the last 3 seconds: songs run out.
+
+## 12. On-screen text
+- None unless the user asks for it.
+- If used: first person if the character is the seller, same position for as long as it is on screen, emojis checked at full size.
+- Safe zone for Reels: between y 300 and y 1250 of 1920, 60 px free at the sides, not over faces or the product.
+- Add captions after the upscale so they stay sharp, timed by seconds, not frame numbers.
+
+## 13. Working fast
+- Reuse before rebuilding: approved stills, drivers, prompts, sound lists. A character or product swap of an approved video means editing its stills and re-rendering only the takes that change.
+- For split tests change ONE thing per version: the first 3 seconds, the caption, the character, the place or the product.
+- Check running jobs before submitting. Accounts have a limit on jobs at once (often 6).
+- Check that every request has its start image, end image and audio attached before sending. Missing inputs waste the credits.
+- A request that times out may still have created the job: list recent generations before resending.
+- Work on stills, sound and checks while renders run.
+- Uploads: `media_upload`, PUT the file with the header `If-None-Match: *`, then `media_confirm`. Helpers: `tools/hfput.sh`, `tools/hfput_json.py`.
+
+## 14. FILL IN: this business
+Ask the user for these in the first session and keep them current.
+- **Products:** name, exact variant, supplier link, what it really does, power source, locked master image in `products/<name>/`.
+- **Buyers:** who they are, what they want, what they already doubt.
+- **Characters:** name, look, outfit, approved face and body pictures in `characters/<name>/`.
+- **Voices:** character, model, voice ID, settings, approved sample file, permission if cloned.
+- **Brands and songs we may use:** permission confirmed by the user, with the date.
+- **Stores:** domain, live theme, prices, supplier. Check the connected store before every edit.
+- **Budget:** credits per video, per week.
+- **House rules:** captions, music, video length, anything never to show.
+
+## 15. Lessons log
+Add one line per lesson: date, what went wrong, the cause, the fix.
