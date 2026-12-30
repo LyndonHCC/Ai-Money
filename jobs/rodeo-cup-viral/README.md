@@ -2,7 +2,25 @@
 
 Status Dec 30, 2026: stills made (`storyboard.jpg`), waiting for the user's yes on stills and credits. No video rendered yet. Product: `products/rodeo-cup/`.
 
-## Proof (plays read from TikTok / Instagram on Dec 30, 2026)
+## AI references (use these; plays read from TikTok on Dec 30, 2026)
+The user wants AI-made product posts only. "AI" = TikTok's own AI label is on the post. Clips not watched yet: the video files cannot be opened from this environment, the user has to upload them.
+
+| Concept | Plays | Length | AI label | Post |
+|---|---|---|---|---|
+| Faint, cup | 4.6K | 14 s | yes | tiktok.com/@dailysiplab/video/7682674288003910942 "She fainted over a cup" |
+| Shock in the aisle | 11.4K | 11 s | yes | tiktok.com/@howdycozy/video/7706201970280942861 "dropped my whole coffee in the middle of the store" |
+| Run, cowgirl | 5.8K | 13 s | yes | tiktok.com/@howdycozy/video/7705831902724246797 "the way I RAN" |
+| Chase, cup | 338.2K | 15 s | yes | tiktok.com/@dailysiplab/video/7683424301164317983 "now you're being chased for it" |
+| Fight over it, cup | 29.9K | 15 s | yes | tiktok.com/@dailysiplab/video/7686017157213293854 "every woman for herself" |
+| Staff show | 64.2K | 10 s | yes | tiktok.com/@howdycozy/video/7706573607773818126 "the staff knew exactly what they were doing" |
+| Western gift | 669.0K | 15 s | yes | tiktok.com/@cranberrykeeps/video/7687377073068920094 "Send this to your Mom" |
+| Western find | 635.1K | 16 s | yes | tiktok.com/@countryvinyls/video/7678523269233921311 "I'm actually surprised I found this!!" |
+| Comment keyword | 533.5K | 12 s | yes | tiktok.com/@rodeoride0/video/7705956536530652447 "Comment RIDE if you need one" |
+| Don't let them see | 132.9K | 8 s | yes | tiktok.com/@lorancebuckles/video/7696203036351286541 "DONT let them see this" |
+
+No AI product post with a carry-out was found, so concept 3 has no AI reference.
+
+## Older proof, real people (do NOT base our videos on these)
 Picked from captions, tags, lengths and press reports. The clips themselves could not be opened from this environment, so beat timings below are ours, not copied from them. Watch the four marked * before the stills are made.
 
 | Plays | Length | Clip | What it proves |

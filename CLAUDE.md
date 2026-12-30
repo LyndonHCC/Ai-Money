@@ -186,6 +186,7 @@ Ask the user for these in the first session and keep them current.
   - findcentral.live (qziemd-un.myshopify.com), Shopify, Horizon 4.5.1, live theme id 192372670700. New store, still behind its password page on Dec 30, 2026. Product: Rodeo Cowhide Tumbler, page files in `stores/rodeo-cup/`. Prices approved by the user Dec 30, 2026: Buy 1 $59.99 (was $69.99), Buy 2 $99.99 (was $139.98), Buy 3 $139.99 (was $209.97). Add-ons not confirmed yet. Connector sign-in failed Dec 30 (it connects without asking for a store), so the user was given a theme zip and product CSV to upload by hand; see that README. The user asked to put it live once finished. Do NOT add the Stanley name to the store: the user wants the page kept as it is (Dec 30, 2026).
 - **Budget:** credits per video, per week.
 - **Concept taste:** the user wants proven viral store concepts (fainting in the store, running to Target for the cup) with everyone in cowgirl outfits. Pack: `jobs/rodeo-cup-viral/`.
+- **References (Dec 30, 2026):** only copy concepts from AI-made organic posts that promote products like ours (AI western and cup pages). Never base a video on clips of real people. The TikTok scraper returns `isAiGenerated` per post: use it to filter. The label is missing on some AI posts, so say "not labelled" instead of guessing.
 - **House rules:** captions, music, video length, anything never to show.
 
 ## 15. Lessons log
