@@ -182,6 +182,7 @@ Ask the user for these in the first session and keep them current.
 - **Voices:** character, model, voice ID, settings, approved sample file, permission if cloned.
 - **Brands and songs we may use:** permission confirmed by the user, with the date.
 - **Stores:** domain, live theme, prices, supplier. Check the connected store before every edit.
+  - findcentral.live (qziemd-un.myshopify.com), Shopify, Horizon 4.5.1, live theme id 192372670700. New store, still behind its password page on Dec 30, 2026. Product: Rodeo Cowhide Tumbler, page files in `stores/rodeo-cup/`. Placeholder prices, not confirmed: Buy 1 $59.99, Buy 2 $99.99, Buy 3 $139.99. The user asked to put it live once finished.
 - **Budget:** credits per video, per week.
 - **House rules:** captions, music, video length, anything never to show.
 
