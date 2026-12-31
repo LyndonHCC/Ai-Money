@@ -4,9 +4,19 @@
       {
         "matcher": "startup|resume",
         "hooks": [
-          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/session_setup.sh\"", "timeout": 600 }
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/session_setup.sh\"",
+            "timeout": 600
+          }
         ]
       }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "mcp__Higgsfield",
+      "mcp__Higgsfield_AI"
     ]
   }
 }
