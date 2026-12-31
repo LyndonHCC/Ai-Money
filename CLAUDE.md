@@ -201,6 +201,8 @@ Ask the user for these in the first session and keep them current.
 - **Budget:** credits per video, per week.
 - **Concept taste:** the user wants proven viral store concepts (fainting in the store, running to Target for the cup) with everyone in cowgirl outfits. Pack: `jobs/rodeo-cup-viral/`.
 - **References (Dec 30, 2026):** only copy concepts from AI-made organic posts that promote products like ours (AI western and cup pages). Never base a video on clips of real people. Search Instagram and Facebook ONLY, not TikTok. Neither site gives an AI label in its data, so say when AI is not confirmed. Best Facebook search phrases: "literally fainted when she saw", "dropped her coffee", "Comment COWGIRL".
+- **Look (user, Dec 31, 2026):** the wooden-table "concept vs product" video was rejected as "AI slop". Videos must look like a person filmed them on a phone: real kitchen or store, flat indoor light, hand-held camera, uneven hands. Never a styled wood set, golden light or a locked camera. Build new shots by editing a frame of our real-looking cup unboxing and copying that footage's own movement.
+- **Song for cowgirl videos (user, Dec 31, 2026):** "Choosin' Texas" by Ella Langley, starting at "She's from Texas". Keep the song file out of this public repository.
 - **House rules:** captions, music, video length, anything never to show.
 
 ## 15. Lessons log
