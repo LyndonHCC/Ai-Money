@@ -59,10 +59,10 @@ def main():
     left = lim["limits"]["maxMonthlyUsageUsd"] - lim["current"]["monthlyUsageUsd"]
     if left < cap:
         sys.exit(f"Only ${left:.2f} of Apify credit is left this month, less than the ${cap:.2f} cap. Lower --cap or wait.")
-    # Views are filtered HERE for Facebook search: that search stops reading after one page when a filter drops its posts.
+    # Facebook search stops after one page when a filter drops its posts, unless checkEveryQuery is on. Views are filtered here.
     if mode == "search":
         jobs = {"ig": ("memo23~instagram-reels-search-scraper", dict(queries=terms, maxResultsPerQuery=40, postedWithinDays=days, minimumViews=least, sortBy="most_viewed", compact=True), instagram),
-                "fb": ("topapi~facebook-search-posts-scraper", dict(searchQueries=terms, postType="video", startDate=f"{days} days", maxPostsPerQuery=25), facebook)}
+                "fb": ("topapi~facebook-search-posts-scraper", dict(searchQueries=terms, postType="video", startDate=f"{days} days", maxPostsPerQuery=25, checkEveryQuery=True), facebook)}
     else:
         fb = [t for t in terms if "facebook.com" in t]
         ig = [t for t in terms if t not in fb]

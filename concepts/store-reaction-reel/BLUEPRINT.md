@@ -10,7 +10,9 @@ Watched and measured Dec 31, 2026 (2 fps sheets, cut detection). Numbers read De
 | Concept vs product: instagram.com/reel/DhVigTmJ0EL (ranch.wallet) | 376,132 views, 6.4%, 0.3 | 14.5 | 4.0, about 9.7 |
 | Same kind of cup: instagram.com/reel/DhhT3Ouo8L5 (cupscoach) | 403,399 views, 2.4%, 3.5 | 13.1 | 4.9 |
 
-They look AI-made to the eye; neither site confirms it.
+Demand for the look itself: instagram.com/reel/DgaCMVoRXDz (the_crafty_bear25), a cowhide-look tumbler craft video, 4,218,690 views, 1.5% likes, Dec 1, 2026. Caption only, not watched.
+
+The four store reels and the cup reel look AI-made to the eye; neither site confirms it.
 
 ## What the store reels share (keep this order)
 1. **0 to about 4-5.5 s, one unbroken shot.** People walk TOWARD the camera, stop, look off to one side, react. The product is not visible yet.
