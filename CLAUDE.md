@@ -174,8 +174,10 @@ Use the `lipsync-check` agent before and after every talking shot. The short ver
 - Run `silencedetect` on every final and look at the last 3 seconds: songs run out.
 
 ## 12. On-screen text
-- None unless the user asks for it.
-- If used: first person if the character is the seller, same position for as long as it is on screen, emojis checked at full size.
+- **Captions copy the reference video (user, Dec 31, 2026):** same font, on screen for the ENTIRE video, and changing at the reference's own times. Read the reference's caption times frame by frame first, then cut our video to fit them.
+- Reference font: TikTok Sans, weight 600, optical size 28, size 61.5 at 1080 wide, white with a 3 px black edge, no box, line step 75, first line centred at y 368. `tools/reference_captions.py` draws it.
+- Reference is centred; move a caption to the right only where it would cover the straw.
+- Otherwise: first person if the character is the seller, same position for as long as it is on screen, emojis checked at full size.
 - Safe zone for Reels: between y 300 and y 1250 of 1920, 60 px free at the sides, not over faces or the product.
 - Add captions after the upscale so they stay sharp, timed by seconds, not frame numbers.
 
@@ -213,3 +215,4 @@ Add one line per lesson: date, what went wrong, the cause, the fix.
 - Dec 31, 2026: captions from looped PNG files ran late. The PNG input needs `-framerate 30`, and overlays are timed with `t`, not `n`.
 - Dec 31, 2026: big blanket or cover scenes: make the uncovered picture first, then edit the cover over it, so the hidden shape fits.
 - Dec 31, 2026: best route so far to a natural product shot: take a frame of our real-looking footage, change only the product in it, then drive that picture with the same footage through Genjutsu Lite at 720p (8 credits for 4 s). Both tries passed. It can take 6 to 8 minutes.
+- Dec 31, 2026: removing a burned-in caption for free: the caption is the only part that never changes, so frames' lowest variation gives an exact mask; fill it with the LaMa model (about 2.4 s a frame). Where a moving product edge crosses the words, first paste that edge from a clean frame by tracking it.

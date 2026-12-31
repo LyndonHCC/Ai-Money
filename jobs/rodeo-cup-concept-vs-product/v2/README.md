@@ -6,3 +6,13 @@ Why version 1 failed: wooden film set, golden light, locked camera, evenly posed
 - Song: "Choosin' Texas", from 25.86 s, so the cut at 4.9 s and the cup reveal keep their beats. The song and the source footage are not stored here (public repository).
 - FINISHED Dec 31, 2026: 12.87 s, 386 frames, 1080x1920, -14 LUFS. Sent to the user with the song and as a silent copy. Opening label at x 165-915, y 790-890, clear of the gem and straw.
 - The finished files are not stored here: they use footage and a song from the private repository.
+
+## Version 3, Dec 31, 2026 (user: reference font, captions the entire video, reference timing)
+14.47 s, 434 frames, 30 fps, same length as the reference. Source = the unboxing without its old caption.
+| Out (s) | Caption | Picture (source frames) |
+|---|---|---|
+| 0-3.97 | The concept.. | homemade cup clip 0-118 |
+| 3.97-10.0 | Vs.. | store 98-146, kitchen 181-308 |
+| 10.0-12.5 | The product | cup leaves the bag 309-383 |
+| 12.5-14.47 | Comment "rodeo" for the link | hold to 385, back to 355, forward again |
+Reference caption changes: 4.0, 10.0, 12.5 s. Its first cut is at 3.97 s, so our first caption changes there, one frame early. Song from 25.703 s so a beat lands on the first cut. No credits used.
