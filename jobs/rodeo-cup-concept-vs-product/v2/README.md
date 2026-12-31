@@ -16,3 +16,12 @@ Why version 1 failed: wooden film set, golden light, locked camera, evenly posed
 | 10.0-12.5 | The product | cup leaves the bag 309-383 |
 | 12.5-14.47 | Comment "rodeo" for the link | hold to 385, back to 355, forward again |
 Reference caption changes: 4.0, 10.0, 12.5 s. Its first cut is at 3.97 s, so our first caption changes there, one frame early. Song from 25.703 s so a beat lands on the first cut. No credits used.
+
+## Test versions, Dec 31, 2026 (user: "make me different versions"). No credits used, same footage as version 3
+Frames: H = homemade clip, S = store, K = kitchen. All 30 fps, song from 25.703 s, cuts on beats.
+| Version | Tests | Length | Edit (captions end at output frame) |
+|---|---|---|---|
+| A | First caption only | 14.47 s | Same picture as version 3. "I can make that myself" to 119, then as version 3 |
+| B | Story order: real cup first | 15.0 s | K331-384, H0-113, S100-146, K181-385, back to 355. "What I wanted" 54, "What I made" 168, "So I got the real one" 391, Comment 450 |
+| C | Length | 8.6 s | H0-69, S114-146, K261-385, back to 355. "The concept.." 70, "Vs.." 151, "The product" 199, Comment 258 |
+Results: fill in views, likes and comments after 48 hours.
