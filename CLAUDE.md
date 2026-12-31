@@ -206,3 +206,7 @@ Ask the user for these in the first session and keep them current.
 ## 15. Lessons log
 Add one line per lesson: date, what went wrong, the cause, the fix.
 - Dec 30, 2026: could not render. The Higgsfield connector in the session was the read-only one. Check for generate tools at the start of any video job; the full connector is at higgsfield.ai/mcp.
+- Dec 31, 2026: WAN 2.7 hides camera or object jumps inside a clip (2 of 4 first tries). Scan frame differences on every clip, cut around the jump, and name small parts in the prompt with what they must not become ("one flat leather tag, NOT a tassel"). Ask for small lid movements only.
+- Dec 31, 2026: `wan2_7` at 1080p costs 2.5 credits a second against 1.5 at 720p and needs no Topaz pass. Use it when lettering must stay sharp.
+- Dec 31, 2026: captions from looped PNG files ran late. The PNG input needs `-framerate 30`, and overlays are timed with `t`, not `n`.
+- Dec 31, 2026: big blanket or cover scenes: make the uncovered picture first, then edit the cover over it, so the hidden shape fits.

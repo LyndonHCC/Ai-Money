@@ -1,5 +1,5 @@
 # Rodeo cup: "The concept vs the product"
-Format: `concepts/store-reaction-reel/BLUEPRINT.md`, number 1. Reference: instagram.com/reel/DhVigTmJ0EL (376,132 views, 14.5 s, cut at 4.0 s). AI origin not confirmed. Pictures made Dec 31, 2026 with gpt_image_2_6, 9:16, 2k, high. Small copies are here; the full 1520x2688 versions are the Higgsfield jobs below. **Waiting for the user's approval.**
+Format: `concepts/store-reaction-reel/BLUEPRINT.md`, number 1. Reference: instagram.com/reel/DhVigTmJ0EL (376,132 views, 14.5 s, cut at 4.0 s). AI origin not confirmed. Pictures made Dec 31, 2026 with gpt_image_2_6, 9:16, 2k, high. Small copies are here; the full 1520x2688 versions are the Higgsfield jobs below. **Approved Dec 31, 2026. Finished: `concept-vs-product.mp4`, 12.8 s, 1080x1920, no sound.**
 
 | File | Job ID | Use |
 |---|---|---|
@@ -23,3 +23,13 @@ Spares: b3afc24c (glueing), 39b284a5 (cup lifted).
 - Video estimate: wan2_7, 720p, 4 s = 6 credits a clip (quoted). 4 takes x 2 tries = 48, plus 20 percent for fixes = about 58. The final upscale has not been quoted.
 - Handle on the right, open straw tip, charm on the side in every picture.
 - This chat's network blocks upload.higgsfield.ai and the CloudFront result links. Import pictures from their public repo links with `media_import_url`; view results through `sandbox_exec` with `image_paths`.
+
+## Finished edit (wan2_7, 1080p native, so no upscale)
+| Part | Job ID | Frames used (30 fps) |
+|---|---|---|
+| Glueing | 1e13c6a7-0203-4a3d-9007-89f9f50a1b27 | 0-118 |
+| Lid opens | d7e71160-2874-45c3-b036-441b0cc00189 | 9-58 |
+| Cup lifted | e5d43051-2acb-4d12-b5ad-f9b400c2426e | 11-97 |
+| Finished cup | 66db9246-2fca-4f13-8f67-4a96eac17bd0 | 62-106, then 105-62 backwards, then 111-149 enlarged 10% |
+Rejected: db6ca158 (lid jumps), 69dfb1ce (tag became a tassel). Jumps inside 66db9246 at frames 55 and 108: cut around. Spent 55 video credits.
+Captions: white bold, black outline, centre x 818, y 262, right of the straw in every shot.
