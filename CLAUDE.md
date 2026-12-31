@@ -212,3 +212,4 @@ Add one line per lesson: date, what went wrong, the cause, the fix.
 - Dec 31, 2026: `wan2_7` at 1080p costs 2.5 credits a second against 1.5 at 720p and needs no Topaz pass. Use it when lettering must stay sharp.
 - Dec 31, 2026: captions from looped PNG files ran late. The PNG input needs `-framerate 30`, and overlays are timed with `t`, not `n`.
 - Dec 31, 2026: big blanket or cover scenes: make the uncovered picture first, then edit the cover over it, so the hidden shape fits.
+- Dec 31, 2026: best route so far to a natural product shot: take a frame of our real-looking footage, change only the product in it, then drive that picture with the same footage through Genjutsu Lite at 720p (8 credits for 4 s). Both tries passed. It can take 6 to 8 minutes.

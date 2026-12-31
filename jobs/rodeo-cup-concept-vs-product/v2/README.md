@@ -1,6 +1,8 @@
 # Version 2 (user, Dec 31, 2026: version 1 looked like AI slop; add the "She's from Texas" song)
 Why version 1 failed: wooden film set, golden light, locked camera, evenly posed hands. Fix: start from the real-looking phone footage of our cup unboxing.
 - Opening 0-2.73 s: homemade felt cup. Picture `homemade-cup.jpg`, job a7d29a52-3a08-4b03-a735-1677e673be4b, edited from the real frame at 11.2 s of the unboxing. Spare: efd371f0-ebaa-4b44-95af-4929b18133af.
-- Its movement: Genjutsu Lite 720p, 8 credits a try, motion clip 4907b5d7-fbcb-401b-bd5a-f77876f88dd8 (same footage, 11.2 s to the end, held to 3.2 s). NOT rendered yet, waiting for the user's yes.
+- Its movement: Genjutsu Lite 720p, 8 credits a try, motion clip 4907b5d7-fbcb-401b-bd5a-f77876f88dd8 (same footage, 11.2 s to the end, held to 3.2 s). Approved Dec 31, 2026. Used: c4f1c86b-8759-4fbf-94a6-9eb92d882dbf, frames 0-81. Spare, also good: a96d52e6-fdb1-4025-b580-2070baabea91. 16 credits.
 - Rest: the Stanley cowgirl unboxing from 2.74 s. A white label (x 90-990, y 294-394) hides the old caption and goes off at 10.18 s, before it could cover the straw.
 - Song: "Choosin' Texas", from 25.86 s, so the cut at 4.9 s and the cup reveal keep their beats. The song and the source footage are not stored here (public repository).
+- FINISHED Dec 31, 2026: 12.87 s, 386 frames, 1080x1920, -14 LUFS. Sent to the user with the song and as a silent copy. Opening label at x 165-915, y 790-890, clear of the gem and straw.
+- The finished files are not stored here: they use footage and a song from the private repository.
