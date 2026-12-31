@@ -31,7 +31,8 @@ This file loads at the start of every session. It holds the working method for t
 | Sounds | `search_sound_effects`, `download_sound_effect`, `separate_stems` | |
 
 - Model names and prices change. Check `models_explore` if a name fails, and run the matching `estimate_*_cost` before the first use of any model. One untested model once cost 256 credits.
-- **Apify** (finding viral videos): the key is a network secret on the "Ai-Money" environment, sent automatically to `api.apify.com`. Never ask for it in chat or write it to a file. Before any run, read `GET /v2/users/me/limits`: the free plan's credit is small and shared by every session. Set `maxTotalChargeUsd` on each run, start with the cheap Instagram search (`tools/ig_ai_sellers.py`), and ask the user before one job uses more than $0.50. TikTok searches used the most credit so far.
+- **Apify** (finding viral videos): the key is a network secret on the "Ai-Money" environment, sent automatically to `api.apify.com`. Never ask for it in chat or write it to a file. Use `tools/find_sellers.py`: it checks the credit left, caps the spend and says when a search failed. Ask the user before one job uses more than $0.50.
+- **Higgsfield permission (user, Dec 31, 2026):** Higgsfield tools run without a permission prompt (`.claude/settings.json`). This does not replace the one approval message with stills and credit cost before rendering (section 3), nor asking before anything is posted publicly, ad money is spent, or something is deleted.
 - If a filter refuses something, use honest wording, change the staging or try another suitable model. Never disguise a licensed character or a real person to get past a filter. Tell the user what was blocked.
 
 ## 2. Rights and honesty
@@ -61,6 +62,14 @@ Stop and ask only when the cap would be exceeded, a new character, voice or prod
 | 3 Full | Speech, crowds, readable text, venues, logos | All gates, 3 to 4 renders, 720p for the opening or the detailed shot only |
 
 At most 2 review rounds per still. After that, show the user the best option and name the flaw.
+
+## 3b. Finding products and concepts (user rule, Dec 31, 2026: every product)
+1. **Search** Instagram and Facebook for organic sellers in the sellers' own caption words ("Comment COWGIRL if you want one", "don't show this to a nurse"): `tools/find_sellers.py search`. Then pull the best sellers' whole pages: `tools/find_sellers.py page`.
+2. **Judge** by views, like rate AND comments per 1,000 views, on posts from the last 60 days. Skip affiliates, real-person creators and off-topic hits. The two sites' tools can count one video differently: name the source and date.
+3. **Product:** in the same pass look for a version nobody sells yet and a supplier that can ship it. "Nobody sells it" needs two searches over 90 days that DID return videos. No supplier found means the product is not ready: say so.
+4. **Watch before planning.** Never write a concept from a caption or a view count. This session cannot open Instagram or Facebook video links, but the Higgsfield `sandbox_exec` tool can: download there, make 2 fps sheets, measure the cuts, look at them with `image_paths`.
+5. **Match check.** Every concept names one proven seller video, its numbers, and keeps its beats in order. A concept with no such video is labelled "unproven" and never goes first.
+6. **Apply to OUR product:** keep the format and timing, swap in our product, new people and our product's real use. Copy no face, brand, claim or feature we lack.
 
 ## 4. Study the reference first
 1. Work on a constant-frame-rate copy (screen recordings vary). Crop away the app UI, but never crop through a face: use the caption-removal model for overlays near a face.
@@ -186,10 +195,14 @@ Ask the user for these in the first session and keep them current.
 - **Characters:** name, look, outfit, approved face and body pictures in `characters/<name>/`.
 - **Voices:** character, model, voice ID, settings, approved sample file, permission if cloned.
 - **Brands and songs we may use:** permission confirmed by the user, with the date.
+  - Stanley, Target and the other companies in the Rodeo cup ads: the user confirmed on Dec 30, 2026 that they have an advertising deal with all of them. Names and logos may be used in those videos.
 - **Stores:** domain, live theme, prices, supplier. Check the connected store before every edit.
-  - findcentral.live (qziemd-un.myshopify.com), Shopify, Horizon 4.5.1, live theme id 192372670700. New store. The password page was turned off on Dec 30, 2026, so it is open to the public. Product: Rodeo Cowhide Tumbler, page files in `stores/rodeo-cup/`. Prices approved by the user Dec 30, 2026: Buy 1 $59.99 (was $69.99), Buy 2 $99.99 (was $139.98), Buy 3 $139.99 (was $209.97). Add-ons and free shipping not confirmed, so the page leaves both out (Shopify's default rates already give free Standard shipping from $70, otherwise $8). Dec 30, 2026: product created (/products/rodeo-cowhide-tumbler, active on Online Store only, stock not tracked, template `rodeo`), page published to the live theme after the user's yes. Real cart tested on phone and desktop sizes: all three bundle prices match. Checkout page not tested (blocked from the cloud session). Before orders: one checkout test by the user, payments, shipping and refund policies, store name (still "My Store"), supplier for this exact cup. Sale countdown ends Jan 4, 2027, 11:59 pm Eastern: prices go back up then. The user asked to put it live once finished.
+  - findcentral.live (qziemd-un.myshopify.com), Shopify, Horizon 4.5.1, live theme id 192372670700. New store. The password page was turned off on Dec 30, 2026, so it is open to the public. Product: Rodeo Cowhide Tumbler, page files in `stores/rodeo-cup/`. Prices approved by the user Dec 30, 2026: Buy 1 $59.99 (was $69.99), Buy 2 $99.99 (was $139.98), Buy 3 $139.99 (was $209.97). Add-ons and free shipping not confirmed, so the page leaves both out (Shopify's default rates already give free Standard shipping from $70, otherwise $8). Dec 30, 2026: product created (/products/rodeo-cowhide-tumbler, active on Online Store only, stock not tracked, template `rodeo`), page published to the live theme after the user's yes. Real cart tested on phone and desktop sizes: all three bundle prices match. Checkout page not tested (blocked from the cloud session). Before orders: one checkout test by the user, payments, shipping and refund policies, store name (still "My Store"), supplier for this exact cup. Sale countdown ends Jan 4, 2027, 11:59 pm Eastern: prices go back up then. The user asked to put it live once finished. Keep the Stanley name off the store page (user, Dec 30, 2026).
 - **Budget:** credits per video, per week.
+- **Concept taste:** the user wants proven viral store concepts (fainting in the store, running to Target for the cup) with everyone in cowgirl outfits. Pack: `jobs/rodeo-cup-viral/`.
+- **References (Dec 30, 2026):** only copy concepts from AI-made organic posts that promote products like ours (AI western and cup pages). Never base a video on clips of real people. Search Instagram and Facebook ONLY, not TikTok. Neither site gives an AI label in its data, so say when AI is not confirmed. Best Facebook search phrases: "literally fainted when she saw", "dropped her coffee", "Comment COWGIRL".
 - **House rules:** captions, music, video length, anything never to show.
 
 ## 15. Lessons log
 Add one line per lesson: date, what went wrong, the cause, the fix.
+- Dec 30, 2026: could not render. The Higgsfield connector in the session was the read-only one. Check for generate tools at the start of any video job; the full connector is at higgsfield.ai/mcp.
